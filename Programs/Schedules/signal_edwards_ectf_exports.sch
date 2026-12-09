@@ -1,0 +1,11 @@
+1
+3
+signal_edwards_ectf_exports-0:18 signal_edwards_ectf_exports-ectf_edwards_to_u_3pc-1:181 signal_edwards_ectf_exports-random_128-2:889
+1 0
+0
+compile.py --prime 57896044618658097711785492504343953926634992332820282019728792003956564819949 -E shamir Programs/Source/signal_edwards_ectf_exports.mpc
+p:57896044618658097711785492504343953926634992332820282019728792003956564819949
+opts: edabit split
+sec:40
+lg2:0
+online:6624 offline:20480 n_parties:3

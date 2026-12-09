@@ -1,0 +1,23 @@
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 8029: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 50.6 ms
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+e2e SRAuthn runs: 3
+offline time: 134.005693 seconds
+online time: 20.755952 seconds
+  session setup time: 19.004578 seconds
+  commitment time: 0.318196 seconds
+  sendmsg time: 0.918363 seconds
+total time: 154.761644 seconds
+check: offline + online = total OK
+Final network queue statistics:
+qdisc netem 8029: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 2036495128 bytes 73178 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 2Kb 31p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  9                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0

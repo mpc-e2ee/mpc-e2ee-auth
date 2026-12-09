@@ -1,0 +1,87 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "simde-tests",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "munit::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-munit-Debug-d20ce8f1f175927b41e7.json",
+					"name" : "munit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "run-tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-run-tests-Debug-634bb0e204d63727e032.json",
+					"name" : "run-tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simde-test-emul::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simde-test-emul-Debug-d2fadc151b0058ec256b.json",
+					"name" : "simde-test-emul",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simde-test-native::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simde-test-native-Debug-7112aa2e928be3c3a283.json",
+					"name" : "simde-test-native",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user/code/MP-SPDZ/build",
+		"source" : "/home/user/code/MP-SPDZ/deps/libOTe/cryptoTools/thirdparty/simde/test"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

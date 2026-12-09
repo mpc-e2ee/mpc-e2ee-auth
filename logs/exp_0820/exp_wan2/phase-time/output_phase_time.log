@@ -1,0 +1,7 @@
+phase-time runs: 1
+offline time: 13.466800 seconds
+online time: 2.930633 seconds
+  setup sender time: 2.773200 seconds
+    asymmetric ratchet time: 2.330630 seconds
+  sendmsg time: 0.157433 seconds
+total time: 16.397433 seconds

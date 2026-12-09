@@ -1,0 +1,9 @@
+make: Nothing to be done for 'signal-ag2pc'.
+e2e runs: 3
+offline time: 37.558369 seconds
+online time: 2.448780 seconds
+  session setup time: 1.917928 seconds
+  auth prf time: 0.210081 seconds
+  sendmsg time: 0.243084 seconds
+total time: 40.007148 seconds
+check: offline + online = total OK

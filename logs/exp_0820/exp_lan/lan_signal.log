@@ -1,0 +1,21 @@
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.4 ms
+make: Nothing to be done for 'signal-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+signal runs: 1
+offline time: 12.326131 seconds
+online time: 0.817220 seconds
+  session setup time: 0.642849 seconds
+    setup sender time: 0.642844 seconds
+  auth prf time: 0.069395 seconds
+  sendmsg time: 0.077839 seconds
+    sratchet time: 0.040168 seconds
+    setup encrypt time: 0.027932 seconds
+total time: 13.143351 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2

@@ -1,0 +1,42 @@
+
+===== run 1 port 24000 =====
+[server] sign preprocessing generated 1 malicious additive (Mascot) ECDSA tuple(s) in 0.311206 seconds
+SPDZ Ed25519 open counter: 1
+[server] Edwards offline phase 0.712545 seconds
+[offline server Edwards prekey signature verified]
+[offline pregenerate triples+inverses] 0.863339 seconds
+[online server ek+rchk generation] 0.0547862 seconds
+SPDZ Ed25519 open counter: 2
+SPDZ gfp open counter: 10
+[protocol] malicious additive (Mascot) Edwards points + Pi^ECTF (n=3)
+[offline process setup] 0.00178115 seconds
+[offline machine setup] 0.146981 seconds
+[server session Pi^ECTF sequential] 1.21892 seconds
+[Pi^ECTF in-memory] fresh additive shares ready
+[pre-AGMPC offline time] 1.74004 seconds
+[pre-AGMPC online time] 1.29885 seconds
+# Authentication PRF verified successfully for server 0
+[protocol] EMP-AGMPC CMPC (n=3)
+[input sharing] 3-party additive (all 3 parties online)
+[workflow] non-robust three-server Authn baseline with separate client
+[message] sid || id || nonce_c || r
+[credential] PRF_r(nonce_c || j), j in {1,2,3}
+[circuit scope] HKDF init + ARatchet step 1 + one 3-output PRF + HKDF_M + AES-CBC/HMAC
+[Pi^ECTF] in-memory MP-SPDZ additive shares consumed
+server->client verification ok
+three-server Authn credential verification ok
+[offline time] 32.860489 seconds
+  pre-AGMPC offline: 1.740044 seconds
+  EMP-AGMPC offline: 31.120445 seconds
+[online time] 1.960646 seconds
+[session setup time] 1.589565 seconds
+[setup sender time] 1.481558 seconds
+    MP-SPDZ Pi^ECTF online: 1.218917 seconds
+[auth prf time] 0.140515 seconds
+[sendmsg time] 0.230567 seconds
+[sratchet time] 0.113143 seconds
+[setup encrypt time] 0.080504 seconds
+[total time] 34.821134 seconds
+[total communication] 784387754 bytes
+Significant amount of unused inverses of SPDZ gfp distorting the benchmark. For more accurate benchmarks, consider reducing the batch size with --batch-size.
+SPDZ gfp open counter: 126

@@ -1,0 +1,34 @@
+make: Nothing to be done for 'signal-phase-time-recv-ag2pc'.
+
+===== Phase-Time (SetupReceiver) Results =====
+
+--- Server (player 0) ---
+# [server] offline phase time: 52.362 seconds
+# [server] SetupReceiver time: 6.70162 seconds
+# [server recv] symmetric key ratchet time: 0.0868947 seconds
+# [server recv] decrypt time: 0.118671 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.205702 seconds
+
+--- Server (player 1) ---
+# [server] offline phase time: 52.3354 seconds
+# [server] SetupReceiver time: 6.70419 seconds
+# [server recv] symmetric key ratchet time: 0.0863354 seconds
+# [server recv] decrypt time: 0.117652 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.204148 seconds
+
+--- Client ---
+# [client] offline phase time: 52.3639 seconds
+[client recv: hello] server prepk signature verified
+# [client] symmetric ratchet update time time: 1.0054e-05 seconds
+# [client] message encryption time time: 8.444e-05 seconds
+
+Full logs in: /home/user/code/signal/mpc-e2ee/logs/wan3/
+[asymmetric ratchet] # [setup receiver] asymmetric key setup time: 1.59359 seconds
+phase-time-recv runs: 1
+offline time: 52.362000 seconds
+online time: 6.907322 seconds
+  setup receiver time: 6.701620 seconds
+    asymmetric ratchet time: 1.593590 seconds
+  recvmsg time: 0.205702 seconds
+total time: 59.269322 seconds
+All phases completed successfully.

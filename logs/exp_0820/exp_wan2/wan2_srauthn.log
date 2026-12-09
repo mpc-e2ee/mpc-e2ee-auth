@@ -1,0 +1,30 @@
+Applying isolated setting: delay 10ms (RTT ~2x), rate 1gbit
+qdisc netem 801f: root refcnt 2 limit 100000 delay 10ms rate 1Gbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 20.3 ms
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+SRAuthn runs: 1
+offline time: 14.450698 seconds
+online time: 3.144825 seconds
+  session setup time: 2.846889 seconds
+    setup sender time: 2.846884 seconds
+  commitment time: 0.044245 seconds
+  sendmsg time: 0.161538 seconds
+    sratchet time: 0.064049 seconds
+    setup encrypt time: 0.055859 seconds
+total time: 17.595523 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2
+Final network queue statistics:
+qdisc netem 801f: root refcnt 2 limit 100000 delay 10ms rate 1Gbit
+ Sent 678635419 bytes 23917 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 1848b 28p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  3                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0

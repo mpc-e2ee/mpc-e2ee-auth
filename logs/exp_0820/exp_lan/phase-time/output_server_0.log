@@ -1,0 +1,47 @@
+connected
+1280 1792 512 740695
+ABIT	1.85565e+06
+check	794751
+permute	62796
+connected
+256 1024 768 379804
+ABIT	930642
+check	427669
+permute	69331
+connected
+768 768 193 96438
+ABIT	350924
+check	179350
+permute	9254
+=== Phase-Time Server Test (id=0) ===
+# Initial public key generation time: 0.108609 seconds
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 3
+Generated 3 tuples in 0.199125 seconds, throughput 15.0659, 268.153 kbytes per tuple
+Broadcasting 0.002628 MB in 34 rounds, taking 0.079594 seconds
+Exchanging one-to-one 0.71248 MB in 6 rounds, taking 0.0209252 seconds
+Partial broadcasting 0.000104 MB in 4 rounds, taking 0.00902143 seconds
+Receiving one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+Sending one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+
+SPDZ Ed25519 open counter: 1
+Minimal signing took 4.59994 ms and sending 96 bytes
+Broadcasting 9.6e-05 MB in 2 rounds, taking 0.00457403 seconds
+
+SPDZ Ed25519 open counter: 0
+# [server] offline phase time: 9.88766 seconds
+# [setup sender] client prepk signature verification time: 0.0026474 seconds
+[setup sender] client prepk signature verified
+SPDZ Ed25519 open counter: 1
+# [setup sender] asymmetric key update time: 0.544039 seconds
+# [setup sender] total time: 0.66104 seconds
+# [server] SetupSender time: 0.661045 seconds
+# [server send] symmetric key ratchet time: 0.0520578 seconds
+# [server send] encrypt time: 0.0254316 seconds
+# [server send] total time: 0.087246 seconds
+# [server] send_message (SRatchet_send + Encrypt) time: 0.0872717 seconds
+=== Phase-Time Server Test Complete ===
+SPDZ gfp open counter: 3
+SPDZ gfp open counter: 42
+SPDZ gfp open counter: 1
+SPDZ gfp open counter: 15

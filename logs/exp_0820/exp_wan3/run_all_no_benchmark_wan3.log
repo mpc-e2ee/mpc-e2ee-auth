@@ -1,0 +1,266 @@
+WAN3 profile: delay=25ms rate=200mbit limit=100000
+Will run 7 tests (run_benchmark_* excluded):
+  - wan3_signal  (run_signal.sh)
+  - wan3_srauthn  (run_srauthn.sh)
+  - wan3_e2e  (run_e2e.sh)
+  - wan3_e2e_srauthn  (run_e2e_srauthn.sh)
+  - wan3_phase_time  (run_signal_phase_time.sh)
+  - wan3_phase_time_recv  (run_signal_phase_time_recv.sh)
+  - wan3_encrypt_benchmark  (run_signal_encrypt_benchmark.sh)
+
+===== running wan3_signal =====
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 8026: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 51.0 ms
+make: Nothing to be done for 'signal-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+signal runs: 1
+offline time: 52.128361 seconds
+online time: 7.039604 seconds
+  session setup time: 6.188170 seconds
+    setup sender time: 6.188164 seconds
+  auth prf time: 0.312566 seconds
+  sendmsg time: 0.335631 seconds
+    sratchet time: 0.106058 seconds
+    setup encrypt time: 0.128365 seconds
+total time: 59.167965 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2
+Final network queue statistics:
+qdisc netem 8026: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 832545158 bytes 28463 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 2310b 35p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  1                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0
+
+===== running wan3_srauthn =====
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 8027: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 50.2 ms
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+SRAuthn runs: 1
+offline time: 44.713391 seconds
+online time: 6.919453 seconds
+  session setup time: 6.323637 seconds
+    setup sender time: 6.323632 seconds
+  commitment time: 0.105250 seconds
+  sendmsg time: 0.315908 seconds
+    sratchet time: 0.089425 seconds
+    setup encrypt time: 0.125408 seconds
+total time: 51.632843 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2
+Final network queue statistics:
+qdisc netem 8027: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 678881594 bytes 24314 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 2244b 34p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  4                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0
+
+===== running wan3_e2e =====
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 8028: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 50.2 ms
+make: Nothing to be done for 'signal-ag2pc'.
+e2e runs: 3
+offline time: 156.473930 seconds
+online time: 21.057877 seconds
+  session setup time: 18.585831 seconds
+  auth prf time: 0.990702 seconds
+  sendmsg time: 0.921211 seconds
+total time: 177.531807 seconds
+check: offline + online = total OK
+Final network queue statistics:
+qdisc netem 8028: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 2497982774 bytes 85647 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 2244b 34p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  9                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0
+
+===== running wan3_e2e_srauthn =====
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 8029: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 50.6 ms
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+e2e SRAuthn runs: 3
+offline time: 134.005693 seconds
+online time: 20.755952 seconds
+  session setup time: 19.004578 seconds
+  commitment time: 0.318196 seconds
+  sendmsg time: 0.918363 seconds
+total time: 154.761644 seconds
+check: offline + online = total OK
+Final network queue statistics:
+qdisc netem 8029: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 2036495128 bytes 73178 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 2Kb 31p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  9                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0
+
+===== running wan3_phase_time =====
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 802a: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 51.1 ms
+make: Nothing to be done for 'signal-phase-time-ag2pc'.
+
+===== Phase-Time Results =====
+
+--- Server (player 0) ---
+# [server] offline phase time: 41.6953 seconds
+# [server] SetupSender time: 6.165 seconds
+# [server send] symmetric key ratchet time: 0.0834631 seconds
+# [server send] encrypt time: 0.111953 seconds
+# [server send] total time: 0.296583 seconds
+# [server] send_message (SRatchet_send + Encrypt) time: 0.296591 seconds
+
+--- Server (player 1) ---
+# [server] offline phase time: 41.667 seconds
+# [server] SetupSender time: 6.16639 seconds
+# [server send] symmetric key ratchet time: 0.0851274 seconds
+# [server send] encrypt time: 0.114066 seconds
+# [server send] total time: 0.297342 seconds
+# [server] send_message (SRatchet_send + Encrypt) time: 0.297351 seconds
+
+--- Client ---
+# [client] offline phase time: 41.6977 seconds
+[client recv: hello] server prepk signature verified
+# [client] SetupReceiver (recv_hello) time: 1.0399 seconds
+# [client] symmetric ratchet update time time: 1.1973e-05 seconds
+# [client] message decryption time time: 3.3202e-05 seconds
+# [client] recv_message (SRatchet_recv + Decrypt) time: 5.443 seconds
+
+Full logs in: /home/user/code/signal/mpc-e2ee/logs/wan3/
+[asymmetric ratchet] # [setup sender] asymmetric key update time: 5.15026 seconds
+phase-time runs: 1
+offline time: 41.695300 seconds
+online time: 6.461591 seconds
+  setup sender time: 6.165000 seconds
+    asymmetric ratchet time: 5.150260 seconds
+  sendmsg time: 0.296591 seconds
+total time: 48.156891 seconds
+All phases completed successfully.
+Final network queue statistics:
+qdisc netem 802a: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 641662178 bytes 22035 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 1122b 17p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  3                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0
+
+===== running wan3_phase_time_recv =====
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 802b: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 50.2 ms
+make: Nothing to be done for 'signal-phase-time-recv-ag2pc'.
+
+===== Phase-Time (SetupReceiver) Results =====
+
+--- Server (player 0) ---
+# [server] offline phase time: 52.362 seconds
+# [server] SetupReceiver time: 6.70162 seconds
+# [server recv] symmetric key ratchet time: 0.0868947 seconds
+# [server recv] decrypt time: 0.118671 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.205702 seconds
+
+--- Server (player 1) ---
+# [server] offline phase time: 52.3354 seconds
+# [server] SetupReceiver time: 6.70419 seconds
+# [server recv] symmetric key ratchet time: 0.0863354 seconds
+# [server recv] decrypt time: 0.117652 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.204148 seconds
+
+--- Client ---
+# [client] offline phase time: 52.3639 seconds
+[client recv: hello] server prepk signature verified
+# [client] symmetric ratchet update time time: 1.0054e-05 seconds
+# [client] message encryption time time: 8.444e-05 seconds
+
+Full logs in: /home/user/code/signal/mpc-e2ee/logs/wan3/
+[asymmetric ratchet] # [setup receiver] asymmetric key setup time: 1.59359 seconds
+phase-time-recv runs: 1
+offline time: 52.362000 seconds
+online time: 6.907322 seconds
+  setup receiver time: 6.701620 seconds
+    asymmetric ratchet time: 1.593590 seconds
+  recvmsg time: 0.205702 seconds
+total time: 59.269322 seconds
+All phases completed successfully.
+Final network queue statistics:
+qdisc netem 802b: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 830454816 bytes 26825 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 1584b 24p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  6                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0
+
+===== running wan3_encrypt_benchmark =====
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 802c: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 50.2 ms
+Building Signal-in-SMPC encrypt benchmark and seven sized circuits ...
+make: Nothing to be done for 'signal-encrypt-benchmark'.
+Signal-in-SMPC encrypt benchmark
+aggregation: per-run maximum of party 0 and party 1
+size         runs     offline(s)      online(s)       total(s)
+16B             5       4.310390       0.114461       4.424082
+32B             5       4.558988       0.114695       4.672763
+64B             5       5.879282       0.118300       5.997169
+128B            5       7.604631       0.123973       7.727728
+256B            5       9.333658       0.137124       9.469801
+512B            5      15.000294       0.163475      15.161317
+1KB             5      26.629126       0.212893      26.836398
+party logs: /home/user/code/signal/mpc-e2ee/logs/signal-encrypt-benchmark/wan3/output_signal_encrypt_party_0.log, /home/user/code/signal/mpc-e2ee/logs/signal-encrypt-benchmark/wan3/output_signal_encrypt_party_1.log
+summary: /home/user/code/signal/mpc-e2ee/logs/signal-encrypt-benchmark/wan3/output_signal_encrypt.log
+Final network queue statistics:
+qdisc netem 802c: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 6520644772 bytes 164585 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 396b 6p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  36                 0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               2                  0.0
+
+===== summary =====
+OK    wan3_signal                                      60s
+OK    wan3_srauthn                                     53s
+OK    wan3_e2e                                        179s
+OK    wan3_e2e_srauthn                                157s
+OK    wan3_phase_time                                  49s
+OK    wan3_phase_time_recv                             59s
+OK    wan3_encrypt_benchmark                          372s

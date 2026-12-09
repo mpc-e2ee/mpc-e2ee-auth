@@ -1,0 +1,28 @@
+Applying isolated setting: delay 10ms (RTT ~2x), rate 1gbit
+qdisc netem 8024: root refcnt 2 limit 100000 delay 10ms rate 1Gbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 20.6 ms
+Building Signal-in-SMPC encrypt benchmark and seven sized circuits ...
+make: Nothing to be done for 'signal-encrypt-benchmark'.
+Signal-in-SMPC encrypt benchmark
+aggregation: per-run maximum of party 0 and party 1
+size         runs     offline(s)      online(s)       total(s)
+16B             5       1.368614       0.053373       1.421546
+32B             5       1.469392       0.053712       1.522471
+64B             5       1.771722       0.057171       1.828084
+128B            5       2.266499       0.064695       2.329470
+256B            5       2.942758       0.075652       3.015146
+512B            5       4.641497       0.098631       4.736703
+1KB             5       8.063660       0.139522       8.196685
+party logs: /home/user/code/signal/mpc-e2ee/logs/exp_wan2/signal-encrypt-benchmark/output_signal_encrypt_party_0.log, /home/user/code/signal/mpc-e2ee/logs/exp_wan2/signal-encrypt-benchmark/output_signal_encrypt_party_1.log
+summary: /home/user/code/signal/mpc-e2ee/logs/exp_wan2/signal-encrypt-benchmark/output_signal_encrypt.log
+Final network queue statistics:
+qdisc netem 8024: root refcnt 2 limit 100000 delay 10ms rate 1Gbit
+ Sent 6518850714 bytes 162723 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 198b 3p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  4                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0

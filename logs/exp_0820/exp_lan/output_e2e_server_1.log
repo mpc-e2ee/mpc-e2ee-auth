@@ -1,0 +1,249 @@
+
+===== run 1 =====
+Start with id 0
+Received client input message:
+Authentication Input Message:
+# Session ID = 0x3853df95b0989284af2df89c8134522a
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Nonce Share = 0xc25550713fd3ce08fc1d85b86db6249b
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+connected
+1280 1792 512 740695
+ABIT	1.84287e+06
+check	753735
+permute	62536
+connected
+256 1024 768 379804
+ABIT	949497
+check	469261
+permute	66799
+connected
+1152 1152 577 145544
+ABIT	472491
+check	251452
+permute	9364
+connected
+608 864 769 253344
+ABIT	824601
+check	420714
+permute	9986
+role: main node
+# Initial public key generation time: 0.111768 seconds
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 3
+Generated 3 tuples in 0.198856 seconds, throughput 15.0863, 268.153 kbytes per tuple
+Broadcasting 0.002628 MB in 34 rounds, taking 0.0799135 seconds
+Exchanging one-to-one 0.71248 MB in 6 rounds, taking 0.0198769 seconds
+Partial broadcasting 0.000104 MB in 4 rounds, taking 0.0089592 seconds
+Receiving one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+Sending one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+
+SPDZ Ed25519 open counter: 1
+Minimal signing took 4.53109 ms and sending 96 bytes
+Broadcasting 9.6e-05 MB in 2 rounds, taking 0.00450011 seconds
+
+SPDZ Ed25519 open counter: 0
+# [server] offline phase time: 12.3698 seconds
+# [setup sender] client prepk signature verification time: 0.00271037 seconds
+[setup sender] client prepk signature verified
+SPDZ Ed25519 open counter: 1
+# [setup sender] asymmetric key update time: 0.520254 seconds
+# [setup sender] total time: 0.633895 seconds
+# [server] session setup (SetupSender) time: 0.6339 seconds
+# [server] auth prf setup time: 0.0703622 seconds
+Authentication Input Message:
+# Session ID = 0x3853df95b0989284af2df89c8134522a
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Nonce Share = 0xc25550713fd3ce08fc1d85b86db6249b
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+# [server send] symmetric key ratchet time: 0.0423664 seconds
+# [server auth send] aes circuit time: 0.0278352 seconds
+# [server] encrypt time: 0.0278689 seconds
+# [server] send time: 0.079569 seconds
+# [server] send message time: 0.0795873 seconds
+# Authentication PRF verified successfully
+# [e2e] verify auth prf time: 0.00455173 seconds
+SPDZ gfp open counter: 3
+SPDZ gfp open counter: 42
+SPDZ gfp open counter: 1
+SPDZ gfp open counter: 15
+# [server] total time: 13.1797 seconds
+[offline time] 12.369790 seconds
+[online time] 0.809928 seconds
+[session setup time] 0.633900 seconds
+[setup sender time] 0.633895 seconds
+[auth prf time] 0.070362 seconds
+[sendmsg time] 0.079587 seconds
+[sratchet time] 0.042366 seconds
+[setup encrypt time] 0.027869 seconds
+[total time] 13.179718 seconds
+
+===== run 2 =====
+Start with id 0
+Received client input message:
+Authentication Input Message:
+# Session ID = 0x2880f1ffaf9174540660e2e9e766687e
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Nonce Share = 0x2b28b5e548eede3bddfe740523413e45
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+connected
+1280 1792 512 740695
+ABIT	1.81452e+06
+check	1.08013e+06
+permute	66331
+connected
+256 1024 768 379804
+ABIT	1.03816e+06
+check	541593
+permute	63646
+connected
+1152 1152 577 145544
+ABIT	482246
+check	237565
+permute	9456
+connected
+608 864 769 253344
+ABIT	829383
+check	328408
+permute	9293
+role: main node
+# Initial public key generation time: 0.105017 seconds
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 3
+Generated 3 tuples in 0.202653 seconds, throughput 14.8036, 268.153 kbytes per tuple
+Broadcasting 0.002628 MB in 34 rounds, taking 0.0803463 seconds
+Exchanging one-to-one 0.71248 MB in 6 rounds, taking 0.0209839 seconds
+Partial broadcasting 0.000104 MB in 4 rounds, taking 0.00903383 seconds
+Receiving one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+Sending one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+
+SPDZ Ed25519 open counter: 1
+Minimal signing took 4.55925 ms and sending 96 bytes
+Broadcasting 9.6e-05 MB in 2 rounds, taking 0.00453665 seconds
+
+SPDZ Ed25519 open counter: 0
+# [server] offline phase time: 12.7654 seconds
+# [setup sender] client prepk signature verification time: 0.00261387 seconds
+[setup sender] client prepk signature verified
+SPDZ Ed25519 open counter: 1
+# [setup sender] asymmetric key update time: 0.532261 seconds
+# [setup sender] total time: 0.645702 seconds
+# [server] session setup (SetupSender) time: 0.64571 seconds
+# [server] auth prf setup time: 0.070358 seconds
+Authentication Input Message:
+# Session ID = 0x2880f1ffaf9174540660e2e9e766687e
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Nonce Share = 0x2b28b5e548eede3bddfe740523413e45
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+# [server send] symmetric key ratchet time: 0.0417063 seconds
+# [server auth send] aes circuit time: 0.0283461 seconds
+# [server] encrypt time: 0.0283735 seconds
+# [server] send time: 0.0791037 seconds
+# [server] send message time: 0.0791061 seconds
+# Authentication PRF verified successfully
+# [e2e] verify auth prf time: 0.00456785 seconds
+SPDZ gfp open counter: 3
+SPDZ gfp open counter: 42
+SPDZ gfp open counter: 1
+SPDZ gfp open counter: 15
+# [server] total time: 13.5872 seconds
+[offline time] 12.765370 seconds
+[online time] 0.821870 seconds
+[session setup time] 0.645710 seconds
+[setup sender time] 0.645702 seconds
+[auth prf time] 0.070358 seconds
+[sendmsg time] 0.079106 seconds
+[sratchet time] 0.041706 seconds
+[setup encrypt time] 0.028373 seconds
+[total time] 13.587239 seconds
+
+===== run 3 =====
+Start with id 0
+Received client input message:
+Authentication Input Message:
+# Session ID = 0xc009f51cdbac988f059e56139baa0517
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Nonce Share = 0xf46546c000d78bf78d0f2f830fef6683
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+connected
+1280 1792 512 740695
+ABIT	1.85983e+06
+check	766752
+permute	63913
+connected
+256 1024 768 379804
+ABIT	960287
+check	438032
+permute	61780
+connected
+1152 1152 577 145544
+ABIT	502989
+check	235448
+permute	9322
+connected
+608 864 769 253344
+ABIT	871793
+check	415176
+permute	9508
+role: main node
+# Initial public key generation time: 0.109962 seconds
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 3
+Generated 3 tuples in 0.196475 seconds, throughput 15.2691, 268.153 kbytes per tuple
+Broadcasting 0.002628 MB in 34 rounds, taking 0.0782583 seconds
+Exchanging one-to-one 0.71248 MB in 6 rounds, taking 0.0206941 seconds
+Partial broadcasting 0.000104 MB in 4 rounds, taking 0.00900424 seconds
+Receiving one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+Sending one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+
+SPDZ Ed25519 open counter: 1
+Minimal signing took 4.50583 ms and sending 96 bytes
+Broadcasting 9.6e-05 MB in 2 rounds, taking 0.00448039 seconds
+
+SPDZ Ed25519 open counter: 0
+# [server] offline phase time: 12.4232 seconds
+# [setup sender] client prepk signature verification time: 0.00250815 seconds
+[setup sender] client prepk signature verified
+SPDZ Ed25519 open counter: 1
+# [setup sender] asymmetric key update time: 0.520676 seconds
+# [setup sender] total time: 0.638309 seconds
+# [server] session setup (SetupSender) time: 0.638318 seconds
+# [server] auth prf setup time: 0.0693609 seconds
+Authentication Input Message:
+# Session ID = 0xc009f51cdbac988f059e56139baa0517
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Nonce Share = 0xf46546c000d78bf78d0f2f830fef6683
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+# [server send] symmetric key ratchet time: 0.0429159 seconds
+# [server auth send] aes circuit time: 0.0307566 seconds
+# [server] encrypt time: 0.0308926 seconds
+# [server] send time: 0.0843581 seconds
+# [server] send message time: 0.0843907 seconds
+# Authentication PRF verified successfully
+# [e2e] verify auth prf time: 0.00486028 seconds
+SPDZ gfp open counter: 3
+SPDZ gfp open counter: 42
+SPDZ gfp open counter: 1
+SPDZ gfp open counter: 15
+# [server] total time: 13.2402 seconds
+[offline time] 12.423209 seconds
+[online time] 0.816982 seconds
+[session setup time] 0.638318 seconds
+[setup sender time] 0.638309 seconds
+[auth prf time] 0.069361 seconds
+[sendmsg time] 0.084391 seconds
+[sratchet time] 0.042916 seconds
+[setup encrypt time] 0.030893 seconds
+[total time] 13.240191 seconds

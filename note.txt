@@ -1,0 +1,44 @@
+PLAYERS=2 Scripts/compile-run.py personal_client_example -E mascot &
+python /home/user/code/MP-SPDZ/ExternalIO/personal-client-example.py 0 2 &
+python /home/user/code/MP-SPDZ/ExternalIO/personal-client-example.py 1 2
+
+PLAYERS=3 Scripts/compile-run.py -Z 3 test_mixed -E semi2k -R 64 &
+python /home/user/code/MP-SPDZ/ExternalIO/test_mixed_client.py 0 3 &
+python /home/user/code/MP-SPDZ/ExternalIO/test_mixed_client.py 1 3 &
+python /home/user/code/MP-SPDZ/ExternalIO/test_mixed_client.py 2 3
+
+Scripts/setup-ssl.sh 3
+Scripts/setup-clients.sh 3
+
+./signal-ecdsa-party.x -p 0 -N 3 
+./signal-ecdsa-party.x -p 1 -N 3 
+./signal-ecdsa-party.x -p 2 -N 3 
+
+./signal-ecdsa-party.x -p 0
+./signal-ecdsa-party.x -p 1
+./compile.py Programs/Source/export-hkdf-r.py --prime 115792089210356248762697446949407573529996955224135760342422259061068512044369
+
+make -j10 signal-client-ecdsa-party.x
+make -j10 signal-server-ecdsa-party.x
+./compile.py Programs/Source/export-hkdf-r.py --prime 115792089210356248762697446949407573530086143415290314195533631308867097853951
+./compile.py Programs/Source/export-hkdf-m.py --prime 115792089210356248762697446949407573530086143415290314195533631308867097853951
+./compile.py Programs/Source/export-aes.py --prime 115792089210356248762697446949407573530086143415290314195533631308867097853951
+./signal-server-ecdsa-party.x -p 0
+./signal-server-ecdsa-party.x -p 1
+./signal-client-ecdsa-party.x -p 2
+
+sudo Scripts/setup-ssl.sh 4
+sudo Scripts/setup-clients.sh 4
+make -j10 signal-client-ecdsa-party.x
+make -j10 signal-server-ecdsa-party.x
+./signal-server-ecdsa-party.x 0
+./signal-server-ecdsa-party.x 1
+./signal-server-ecdsa-party.x 2
+./signal-client-ecdsa-party.x 3
+
+
+改动
+signal-ag2pc-runner.cpp：在每个 AG2PC 电路的 protocol.online() 结束后加了一个计时屏障 io.sync()（emp::NetIO 自带的 1 字节双向握手）。这样即使电路输出只揭示给单方（如 hkdf-m 只给 BOB），两端 runner 也会等对端完成 online 才返回，两端父进程的计时窗口对齐。
+默认开启；如果某次跑分只关心裸吞吐，可设 SIGNAL_AG2PC_TIMING_BARRIER=0 关闭。
+总耗时基本不变：等待本来就会在下一个交互步骤发生，屏障只是把等待归入正确的阶段。
+benchmark（AGMPC 三方）不走这个 runner，不受影响。

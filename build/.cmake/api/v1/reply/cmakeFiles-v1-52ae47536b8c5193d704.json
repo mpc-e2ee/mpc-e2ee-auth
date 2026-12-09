@@ -1,0 +1,1490 @@
+{
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeSystem.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "/home/user/code/MP-SPDZ/build/CMakeFiles/3.22.1/CMakeSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeUnixFindMake.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCompilerId.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCompilerIdDetection.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/ADSP-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/ARMCC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/ARMClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/AppleClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Borland-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Bruce-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Compaq-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Cray-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Embarcadero-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Fujitsu-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GHS-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GNU-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/HP-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IAR-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Intel-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/MSVC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/NVHPC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/NVIDIA-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/PGI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/PathScale-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/SCO-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/SDCC-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/SunPro-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/TI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Watcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/XL-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/XLClang-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/zOS-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeFindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GNU-FindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "/home/user/code/MP-SPDZ/build/CMakeFiles/3.22.1/CMakeCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Platform/Linux-Determine-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCompilerId.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCompilerIdDetection.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/ADSP-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/ARMCC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/ARMClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/AppleClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Borland-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Comeau-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Cray-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Embarcadero-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Fujitsu-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GHS-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/HP-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IAR-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Intel-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/MSVC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/NVHPC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/NVIDIA-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/PGI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/PathScale-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/SCO-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/TI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/Watcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/XL-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeFindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GNU-FindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCXXCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "/home/user/code/MP-SPDZ/build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Platform/Linux.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Platform/UnixPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Platform/Linux-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeTestCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeTestCompilerCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCompilerABI.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeParseImplicitIncludeInfo.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeParseImplicitLinkInfo.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeParseLibraryArchitecture.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeTestCompilerCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCompileFeatures.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Internal/FeatureTesting.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "/home/user/code/MP-SPDZ/build/CMakeFiles/3.22.1/CMakeCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Platform/Linux-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeTestCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeTestCompilerCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCompilerABI.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeParseImplicitIncludeInfo.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeParseImplicitLinkInfo.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeParseLibraryArchitecture.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeTestCompilerCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeDetermineCompileFeatures.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Internal/FeatureTesting.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCXXCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "/home/user/code/MP-SPDZ/build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake"
+		},
+		{
+			"path" : "cmake/ExtraWarningFlags.cmake"
+		},
+		{
+			"path" : "cmake/AddCompilerFlags.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CheckCCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Internal/CheckCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CheckCXXCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CheckCXXSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/Internal/CheckCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CheckSymbolExists.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeConfigurableFile.in"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeConfigurableFile.in"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-3.22/Modules/CMakeConfigurableFile.in"
+		},
+		{
+			"path" : "x86/avx.c"
+		},
+		{
+			"path" : "x86/avx2.c"
+		},
+		{
+			"path" : "x86/clmul.c"
+		},
+		{
+			"path" : "x86/f16c.c"
+		},
+		{
+			"path" : "x86/fma.c"
+		},
+		{
+			"path" : "x86/gfni.c"
+		},
+		{
+			"path" : "x86/mmx.c"
+		},
+		{
+			"path" : "x86/sse.c"
+		},
+		{
+			"path" : "x86/sse2.c"
+		},
+		{
+			"path" : "x86/sse3.c"
+		},
+		{
+			"path" : "x86/sse4.1.c"
+		},
+		{
+			"path" : "x86/sse4.2.c"
+		},
+		{
+			"path" : "x86/ssse3.c"
+		},
+		{
+			"path" : "x86/svml.c"
+		},
+		{
+			"path" : "x86/xop.c"
+		},
+		{
+			"path" : "x86/avx512/2intersect.c"
+		},
+		{
+			"path" : "x86/avx512/abs.c"
+		},
+		{
+			"path" : "x86/avx512/add.c"
+		},
+		{
+			"path" : "x86/avx512/adds.c"
+		},
+		{
+			"path" : "x86/avx512/and.c"
+		},
+		{
+			"path" : "x86/avx512/andnot.c"
+		},
+		{
+			"path" : "x86/avx512/avg.c"
+		},
+		{
+			"path" : "x86/avx512/blend.c"
+		},
+		{
+			"path" : "x86/avx512/broadcast.c"
+		},
+		{
+			"path" : "x86/avx512/cast.c"
+		},
+		{
+			"path" : "x86/avx512/cmp.c"
+		},
+		{
+			"path" : "x86/avx512/cmpeq.c"
+		},
+		{
+			"path" : "x86/avx512/cmpge.c"
+		},
+		{
+			"path" : "x86/avx512/cmpgt.c"
+		},
+		{
+			"path" : "x86/avx512/cmple.c"
+		},
+		{
+			"path" : "x86/avx512/cmplt.c"
+		},
+		{
+			"path" : "x86/avx512/cmpneq.c"
+		},
+		{
+			"path" : "x86/avx512/compress.c"
+		},
+		{
+			"path" : "x86/avx512/copysign.c"
+		},
+		{
+			"path" : "x86/avx512/cvt.c"
+		},
+		{
+			"path" : "x86/avx512/cvts.c"
+		},
+		{
+			"path" : "x86/avx512/div.c"
+		},
+		{
+			"path" : "x86/avx512/extract.c"
+		},
+		{
+			"path" : "x86/avx512/fmadd.c"
+		},
+		{
+			"path" : "x86/avx512/fmsub.c"
+		},
+		{
+			"path" : "x86/avx512/fnmadd.c"
+		},
+		{
+			"path" : "x86/avx512/fnmsub.c"
+		},
+		{
+			"path" : "x86/avx512/insert.c"
+		},
+		{
+			"path" : "x86/avx512/kshift.c"
+		},
+		{
+			"path" : "x86/avx512/load.c"
+		},
+		{
+			"path" : "x86/avx512/loadu.c"
+		},
+		{
+			"path" : "x86/avx512/lzcnt.c"
+		},
+		{
+			"path" : "x86/avx512/madd.c"
+		},
+		{
+			"path" : "x86/avx512/maddubs.c"
+		},
+		{
+			"path" : "x86/avx512/max.c"
+		},
+		{
+			"path" : "x86/avx512/min.c"
+		},
+		{
+			"path" : "x86/avx512/mov.c"
+		},
+		{
+			"path" : "x86/avx512/mov_mask.c"
+		},
+		{
+			"path" : "x86/avx512/movm.c"
+		},
+		{
+			"path" : "x86/avx512/mul.c"
+		},
+		{
+			"path" : "x86/avx512/mulhi.c"
+		},
+		{
+			"path" : "x86/avx512/mulhrs.c"
+		},
+		{
+			"path" : "x86/avx512/mullo.c"
+		},
+		{
+			"path" : "x86/avx512/negate.c"
+		},
+		{
+			"path" : "x86/avx512/or.c"
+		},
+		{
+			"path" : "x86/avx512/packs.c"
+		},
+		{
+			"path" : "x86/avx512/packus.c"
+		},
+		{
+			"path" : "x86/avx512/permutex2var.c"
+		},
+		{
+			"path" : "x86/avx512/permutexvar.c"
+		},
+		{
+			"path" : "x86/avx512/sad.c"
+		},
+		{
+			"path" : "x86/avx512/set.c"
+		},
+		{
+			"path" : "x86/avx512/set1.c"
+		},
+		{
+			"path" : "x86/avx512/set4.c"
+		},
+		{
+			"path" : "x86/avx512/setone.c"
+		},
+		{
+			"path" : "x86/avx512/setr.c"
+		},
+		{
+			"path" : "x86/avx512/setr4.c"
+		},
+		{
+			"path" : "x86/avx512/setzero.c"
+		},
+		{
+			"path" : "x86/avx512/shuffle.c"
+		},
+		{
+			"path" : "x86/avx512/sll.c"
+		},
+		{
+			"path" : "x86/avx512/slli.c"
+		},
+		{
+			"path" : "x86/avx512/sllv.c"
+		},
+		{
+			"path" : "x86/avx512/sqrt.c"
+		},
+		{
+			"path" : "x86/avx512/sra.c"
+		},
+		{
+			"path" : "x86/avx512/srai.c"
+		},
+		{
+			"path" : "x86/avx512/srav.c"
+		},
+		{
+			"path" : "x86/avx512/srl.c"
+		},
+		{
+			"path" : "x86/avx512/srli.c"
+		},
+		{
+			"path" : "x86/avx512/srlv.c"
+		},
+		{
+			"path" : "x86/avx512/store.c"
+		},
+		{
+			"path" : "x86/avx512/storeu.c"
+		},
+		{
+			"path" : "x86/avx512/sub.c"
+		},
+		{
+			"path" : "x86/avx512/subs.c"
+		},
+		{
+			"path" : "x86/avx512/test.c"
+		},
+		{
+			"path" : "x86/avx512/unpackhi.c"
+		},
+		{
+			"path" : "x86/avx512/unpacklo.c"
+		},
+		{
+			"path" : "x86/avx512/xor.c"
+		},
+		{
+			"path" : "x86/avx512/xorsign.c"
+		},
+		{
+			"path" : "arm/neon/aba.c"
+		},
+		{
+			"path" : "arm/neon/abd.c"
+		},
+		{
+			"path" : "arm/neon/abdl.c"
+		},
+		{
+			"path" : "arm/neon/abs.c"
+		},
+		{
+			"path" : "arm/neon/add.c"
+		},
+		{
+			"path" : "arm/neon/addl.c"
+		},
+		{
+			"path" : "arm/neon/addl_high.c"
+		},
+		{
+			"path" : "arm/neon/addlv.c"
+		},
+		{
+			"path" : "arm/neon/addv.c"
+		},
+		{
+			"path" : "arm/neon/addw.c"
+		},
+		{
+			"path" : "arm/neon/addw_high.c"
+		},
+		{
+			"path" : "arm/neon/and.c"
+		},
+		{
+			"path" : "arm/neon/bcax.c"
+		},
+		{
+			"path" : "arm/neon/bic.c"
+		},
+		{
+			"path" : "arm/neon/bsl.c"
+		},
+		{
+			"path" : "arm/neon/cage.c"
+		},
+		{
+			"path" : "arm/neon/cagt.c"
+		},
+		{
+			"path" : "arm/neon/ceq.c"
+		},
+		{
+			"path" : "arm/neon/ceqz.c"
+		},
+		{
+			"path" : "arm/neon/cge.c"
+		},
+		{
+			"path" : "arm/neon/cgez.c"
+		},
+		{
+			"path" : "arm/neon/cgt.c"
+		},
+		{
+			"path" : "arm/neon/cgtz.c"
+		},
+		{
+			"path" : "arm/neon/cle.c"
+		},
+		{
+			"path" : "arm/neon/clez.c"
+		},
+		{
+			"path" : "arm/neon/cls.c"
+		},
+		{
+			"path" : "arm/neon/clt.c"
+		},
+		{
+			"path" : "arm/neon/cltz.c"
+		},
+		{
+			"path" : "arm/neon/clz.c"
+		},
+		{
+			"path" : "arm/neon/cmla.c"
+		},
+		{
+			"path" : "arm/neon/cmla_rot180.c"
+		},
+		{
+			"path" : "arm/neon/cmla_rot270.c"
+		},
+		{
+			"path" : "arm/neon/cmla_rot90.c"
+		},
+		{
+			"path" : "arm/neon/cnt.c"
+		},
+		{
+			"path" : "arm/neon/combine.c"
+		},
+		{
+			"path" : "arm/neon/create.c"
+		},
+		{
+			"path" : "arm/neon/cvt.c"
+		},
+		{
+			"path" : "arm/neon/dot.c"
+		},
+		{
+			"path" : "arm/neon/dot_lane.c"
+		},
+		{
+			"path" : "arm/neon/dup_lane.c"
+		},
+		{
+			"path" : "arm/neon/dup_n.c"
+		},
+		{
+			"path" : "arm/neon/eor.c"
+		},
+		{
+			"path" : "arm/neon/ext.c"
+		},
+		{
+			"path" : "arm/neon/fma.c"
+		},
+		{
+			"path" : "arm/neon/get_high.c"
+		},
+		{
+			"path" : "arm/neon/get_lane.c"
+		},
+		{
+			"path" : "arm/neon/get_low.c"
+		},
+		{
+			"path" : "arm/neon/hadd.c"
+		},
+		{
+			"path" : "arm/neon/hsub.c"
+		},
+		{
+			"path" : "arm/neon/max.c"
+		},
+		{
+			"path" : "arm/neon/maxnm.c"
+		},
+		{
+			"path" : "arm/neon/maxv.c"
+		},
+		{
+			"path" : "arm/neon/min.c"
+		},
+		{
+			"path" : "arm/neon/minnm.c"
+		},
+		{
+			"path" : "arm/neon/minv.c"
+		},
+		{
+			"path" : "arm/neon/mla.c"
+		},
+		{
+			"path" : "arm/neon/mla_n.c"
+		},
+		{
+			"path" : "arm/neon/mlal.c"
+		},
+		{
+			"path" : "arm/neon/mlal_high.c"
+		},
+		{
+			"path" : "arm/neon/mlal_n.c"
+		},
+		{
+			"path" : "arm/neon/mls.c"
+		},
+		{
+			"path" : "arm/neon/mlsl.c"
+		},
+		{
+			"path" : "arm/neon/mlsl_high.c"
+		},
+		{
+			"path" : "arm/neon/mlsl_n.c"
+		},
+		{
+			"path" : "arm/neon/movl.c"
+		},
+		{
+			"path" : "arm/neon/movl_high.c"
+		},
+		{
+			"path" : "arm/neon/movn.c"
+		},
+		{
+			"path" : "arm/neon/movn_high.c"
+		},
+		{
+			"path" : "arm/neon/mul.c"
+		},
+		{
+			"path" : "arm/neon/mul_lane.c"
+		},
+		{
+			"path" : "arm/neon/mul_n.c"
+		},
+		{
+			"path" : "arm/neon/mull.c"
+		},
+		{
+			"path" : "arm/neon/mull_high.c"
+		},
+		{
+			"path" : "arm/neon/mull_n.c"
+		},
+		{
+			"path" : "arm/neon/mvn.c"
+		},
+		{
+			"path" : "arm/neon/neg.c"
+		},
+		{
+			"path" : "arm/neon/orn.c"
+		},
+		{
+			"path" : "arm/neon/orr.c"
+		},
+		{
+			"path" : "arm/neon/padal.c"
+		},
+		{
+			"path" : "arm/neon/padd.c"
+		},
+		{
+			"path" : "arm/neon/paddl.c"
+		},
+		{
+			"path" : "arm/neon/pmax.c"
+		},
+		{
+			"path" : "arm/neon/pmin.c"
+		},
+		{
+			"path" : "arm/neon/qabs.c"
+		},
+		{
+			"path" : "arm/neon/qadd.c"
+		},
+		{
+			"path" : "arm/neon/qdmulh.c"
+		},
+		{
+			"path" : "arm/neon/qdmull.c"
+		},
+		{
+			"path" : "arm/neon/qmovn.c"
+		},
+		{
+			"path" : "arm/neon/qmovn_high.c"
+		},
+		{
+			"path" : "arm/neon/qmovun.c"
+		},
+		{
+			"path" : "arm/neon/qneg.c"
+		},
+		{
+			"path" : "arm/neon/qrdmulh.c"
+		},
+		{
+			"path" : "arm/neon/qrdmulh_n.c"
+		},
+		{
+			"path" : "arm/neon/qshl.c"
+		},
+		{
+			"path" : "arm/neon/qsub.c"
+		},
+		{
+			"path" : "arm/neon/qtbl.c"
+		},
+		{
+			"path" : "arm/neon/qtbx.c"
+		},
+		{
+			"path" : "arm/neon/rbit.c"
+		},
+		{
+			"path" : "arm/neon/reinterpret.c"
+		},
+		{
+			"path" : "arm/neon/rev16.c"
+		},
+		{
+			"path" : "arm/neon/rev32.c"
+		},
+		{
+			"path" : "arm/neon/rev64.c"
+		},
+		{
+			"path" : "arm/neon/rhadd.c"
+		},
+		{
+			"path" : "arm/neon/rnd.c"
+		},
+		{
+			"path" : "arm/neon/rndi.c"
+		},
+		{
+			"path" : "arm/neon/rndm.c"
+		},
+		{
+			"path" : "arm/neon/rndn.c"
+		},
+		{
+			"path" : "arm/neon/rndp.c"
+		},
+		{
+			"path" : "arm/neon/rshl.c"
+		},
+		{
+			"path" : "arm/neon/rshr_n.c"
+		},
+		{
+			"path" : "arm/neon/rsra_n.c"
+		},
+		{
+			"path" : "arm/neon/set_lane.c"
+		},
+		{
+			"path" : "arm/neon/shl.c"
+		},
+		{
+			"path" : "arm/neon/shl_n.c"
+		},
+		{
+			"path" : "arm/neon/shr_n.c"
+		},
+		{
+			"path" : "arm/neon/sqadd.c"
+		},
+		{
+			"path" : "arm/neon/sra_n.c"
+		},
+		{
+			"path" : "arm/neon/st1_lane.c"
+		},
+		{
+			"path" : "arm/neon/st3.c"
+		},
+		{
+			"path" : "arm/neon/st4.c"
+		},
+		{
+			"path" : "arm/neon/sub.c"
+		},
+		{
+			"path" : "arm/neon/subl.c"
+		},
+		{
+			"path" : "arm/neon/subw.c"
+		},
+		{
+			"path" : "arm/neon/subw_high.c"
+		},
+		{
+			"path" : "arm/neon/tbl.c"
+		},
+		{
+			"path" : "arm/neon/tbx.c"
+		},
+		{
+			"path" : "arm/neon/trn.c"
+		},
+		{
+			"path" : "arm/neon/trn1.c"
+		},
+		{
+			"path" : "arm/neon/trn2.c"
+		},
+		{
+			"path" : "arm/neon/tst.c"
+		},
+		{
+			"path" : "arm/neon/uqadd.c"
+		},
+		{
+			"path" : "arm/neon/uzp.c"
+		},
+		{
+			"path" : "arm/neon/uzp1.c"
+		},
+		{
+			"path" : "arm/neon/uzp2.c"
+		},
+		{
+			"path" : "arm/neon/xar.c"
+		},
+		{
+			"path" : "arm/neon/zip.c"
+		},
+		{
+			"path" : "arm/neon/zip1.c"
+		},
+		{
+			"path" : "arm/neon/zip2.c"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "/home/user/code/MP-SPDZ/build",
+		"source" : "/home/user/code/MP-SPDZ/deps/libOTe/cryptoTools/thirdparty/simde/test"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}

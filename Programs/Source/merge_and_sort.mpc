@@ -1,0 +1,29 @@
+
+from util import if_else
+from Compiler import types
+ 
+def maopao(a):
+	n = len(a)
+	@for_range(n)
+	def _(i):
+		@for_range(n)
+		def _(j):
+			@if_((a[i] > a[j]).reveal())
+			def _():
+				# print_ln("!!!")
+				tmp = a[i]
+				a[i] = a[j]
+				a[j] = tmp
+	return a
+ 
+n = 5
+ 
+a = Array(n, sfix)
+ 
+@for_range_opt(n)
+def _(i):
+    a[i] = sfix.get_input_from(0)
+ 
+d = maopao(a) 
+print_ln('Data receive success !!')
+

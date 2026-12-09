@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -rdynamic CMakeFiles/run-tests.dir/run-tests.c.o CMakeFiles/run-tests.dir/x86/run-tests.c.o CMakeFiles/run-tests.dir/x86/avx512/run-tests.c.o CMakeFiles/run-tests.dir/arm/run-tests.c.o CMakeFiles/run-tests.dir/arm/neon/run-tests.c.o -o run-tests  libmunit.a -lm libsimde-test-native.a libsimde-test-emul.a 

@@ -1,0 +1,8 @@
+e2e SRAuthn runs: 3
+offline time: 43.253609 seconds
+online time: 9.236363 seconds
+  session setup time: 8.373836 seconds
+  commitment time: 0.135322 seconds
+  sendmsg time: 0.455276 seconds
+total time: 52.489972 seconds
+check: offline + online = total OK

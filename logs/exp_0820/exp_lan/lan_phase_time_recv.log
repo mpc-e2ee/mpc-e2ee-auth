@@ -1,0 +1,39 @@
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.4 ms
+make: Nothing to be done for 'signal-phase-time-recv-ag2pc'.
+
+===== Phase-Time (SetupReceiver) Results =====
+
+--- Server (player 0) ---
+# [server] offline phase time: 12.8009 seconds
+# [server] SetupReceiver time: 0.729006 seconds
+# [server recv] symmetric key ratchet time: 0.0493754 seconds
+# [server recv] decrypt time: 0.0323033 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.0817868 seconds
+
+--- Server (player 1) ---
+# [server] offline phase time: 12.7987 seconds
+# [server] SetupReceiver time: 0.731205 seconds
+# [server recv] symmetric key ratchet time: 0.051856 seconds
+# [server recv] decrypt time: 0.0291003 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.0810729 seconds
+
+--- Client ---
+# [client] offline phase time: 12.805 seconds
+[client recv: hello] server prepk signature verified
+# [client] symmetric ratchet update time time: 5.656e-06 seconds
+# [client] message encryption time time: 5.4686e-05 seconds
+
+Full logs in: /home/user/code/signal/mpc-e2ee/logs/exp_lan/phase-time-recv/
+[asymmetric ratchet] # [setup receiver] asymmetric key setup time: 0.254741 seconds
+phase-time-recv runs: 1
+offline time: 12.800900 seconds
+online time: 0.810793 seconds
+  setup receiver time: 0.729006 seconds
+    asymmetric ratchet time: 0.254741 seconds
+  recvmsg time: 0.081787 seconds
+total time: 13.611693 seconds
+All phases completed successfully.

@@ -1,0 +1,23 @@
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 8028: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 50.2 ms
+make: Nothing to be done for 'signal-ag2pc'.
+e2e runs: 3
+offline time: 156.473930 seconds
+online time: 21.057877 seconds
+  session setup time: 18.585831 seconds
+  auth prf time: 0.990702 seconds
+  sendmsg time: 0.921211 seconds
+total time: 177.531807 seconds
+check: offline + online = total OK
+Final network queue statistics:
+qdisc netem 8028: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 2497982774 bytes 85647 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 2244b 34p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  9                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0

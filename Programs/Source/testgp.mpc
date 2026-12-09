@@ -1,0 +1,5 @@
+a = sint.get_input_from(0)
+b = sint.get_input_from(1)
+c = sint.get_input_from(2)
+sum = a + b + c
+print_ln('Results =%s',sum.reveal())

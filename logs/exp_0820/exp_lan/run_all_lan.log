@@ -1,0 +1,262 @@
+Caching sudo credentials for the host-mode entries ...
+LAN profile: delay=2ms rate=1gbit limit=100000
+Logs go to: /home/user/code/signal/mpc-e2ee/logs/exp_lan
+Will run 8 tests:
+  - lan_signal  (run_signal.sh, mode=host)
+  - lan_srauthn  (run_srauthn.sh, mode=host)
+  - lan_e2e  (run_e2e.sh, mode=host)
+  - lan_e2e_srauthn  (run_e2e_srauthn.sh, mode=host)
+  - lan_phase_time  (run_signal_phase_time.sh, mode=host)
+  - lan_phase_time_recv  (run_signal_phase_time_recv.sh, mode=host)
+  - lan_encrypt_benchmark  (run_signal_encrypt_benchmark.sh, mode=ns)
+  - lan_benchmark_agmpc  (run_benchmark_agmpc.sh, mode=ns)
+
+===== running lan_signal =====
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.4 ms
+make: Nothing to be done for 'signal-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+signal runs: 1
+offline time: 12.326131 seconds
+online time: 0.817220 seconds
+  session setup time: 0.642849 seconds
+    setup sender time: 0.642844 seconds
+  auth prf time: 0.069395 seconds
+  sendmsg time: 0.077839 seconds
+    sratchet time: 0.040168 seconds
+    setup encrypt time: 0.027932 seconds
+total time: 13.143351 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2
+
+===== running lan_srauthn =====
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.4 ms
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+SRAuthn runs: 1
+offline time: 10.421410 seconds
+online time: 0.771168 seconds
+  session setup time: 0.646779 seconds
+    setup sender time: 0.646775 seconds
+  commitment time: 0.013418 seconds
+  sendmsg time: 0.075982 seconds
+    sratchet time: 0.042063 seconds
+    setup encrypt time: 0.024582 seconds
+total time: 11.192578 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2
+
+===== running lan_e2e =====
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.4 ms
+make: Nothing to be done for 'signal-ag2pc'.
+e2e runs: 3
+offline time: 37.558369 seconds
+online time: 2.448780 seconds
+  session setup time: 1.917928 seconds
+  auth prf time: 0.210081 seconds
+  sendmsg time: 0.243084 seconds
+total time: 40.007148 seconds
+check: offline + online = total OK
+
+===== running lan_e2e_srauthn =====
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.4 ms
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+e2e SRAuthn runs: 3
+offline time: 31.693172 seconds
+online time: 2.350826 seconds
+  session setup time: 1.961519 seconds
+  commitment time: 0.039026 seconds
+  sendmsg time: 0.245199 seconds
+total time: 34.043997 seconds
+check: offline + online = total OK
+
+===== running lan_phase_time =====
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.6 ms
+make: Nothing to be done for 'signal-phase-time-ag2pc'.
+
+===== Phase-Time Results =====
+
+--- Server (player 0) ---
+# [server] offline phase time: 9.88766 seconds
+# [server] SetupSender time: 0.661045 seconds
+# [server send] symmetric key ratchet time: 0.0520578 seconds
+# [server send] encrypt time: 0.0254316 seconds
+# [server send] total time: 0.087246 seconds
+# [server] send_message (SRatchet_send + Encrypt) time: 0.0872717 seconds
+
+--- Server (player 1) ---
+# [server] offline phase time: 9.88548 seconds
+# [server] SetupSender time: 0.666441 seconds
+# [server send] symmetric key ratchet time: 0.0486374 seconds
+# [server send] encrypt time: 0.0253651 seconds
+# [server send] total time: 0.0815962 seconds
+# [server] send_message (SRatchet_send + Encrypt) time: 0.0816031 seconds
+
+--- Client ---
+# [client] offline phase time: 9.89222 seconds
+[client recv: hello] server prepk signature verified
+# [client] SetupReceiver (recv_hello) time: 0.11898 seconds
+# [client] symmetric ratchet update time time: 1.1536e-05 seconds
+# [client] message decryption time time: 2.9319e-05 seconds
+# [client] recv_message (SRatchet_recv + Decrypt) time: 0.627693 seconds
+
+Full logs in: /home/user/code/signal/mpc-e2ee/logs/exp_lan/phase-time/
+[asymmetric ratchet] # [setup sender] asymmetric key update time: 0.544039 seconds
+phase-time runs: 1
+offline time: 9.887660 seconds
+online time: 0.748317 seconds
+  setup sender time: 0.661045 seconds
+    asymmetric ratchet time: 0.544039 seconds
+  sendmsg time: 0.087272 seconds
+total time: 10.635977 seconds
+All phases completed successfully.
+
+===== running lan_phase_time_recv =====
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.4 ms
+make: Nothing to be done for 'signal-phase-time-recv-ag2pc'.
+
+===== Phase-Time (SetupReceiver) Results =====
+
+--- Server (player 0) ---
+# [server] offline phase time: 12.8009 seconds
+# [server] SetupReceiver time: 0.729006 seconds
+# [server recv] symmetric key ratchet time: 0.0493754 seconds
+# [server recv] decrypt time: 0.0323033 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.0817868 seconds
+
+--- Server (player 1) ---
+# [server] offline phase time: 12.7987 seconds
+# [server] SetupReceiver time: 0.731205 seconds
+# [server recv] symmetric key ratchet time: 0.051856 seconds
+# [server recv] decrypt time: 0.0291003 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.0810729 seconds
+
+--- Client ---
+# [client] offline phase time: 12.805 seconds
+[client recv: hello] server prepk signature verified
+# [client] symmetric ratchet update time time: 5.656e-06 seconds
+# [client] message encryption time time: 5.4686e-05 seconds
+
+Full logs in: /home/user/code/signal/mpc-e2ee/logs/exp_lan/phase-time-recv/
+[asymmetric ratchet] # [setup receiver] asymmetric key setup time: 0.254741 seconds
+phase-time-recv runs: 1
+offline time: 12.800900 seconds
+online time: 0.810793 seconds
+  setup receiver time: 0.729006 seconds
+    asymmetric ratchet time: 0.254741 seconds
+  recvmsg time: 0.081787 seconds
+total time: 13.611693 seconds
+All phases completed successfully.
+
+===== running lan_encrypt_benchmark =====
+Applying isolated setting: delay 2ms (RTT ~2x), rate 1gbit
+qdisc netem 801c: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 4.2 ms
+Building Signal-in-SMPC encrypt benchmark and seven sized circuits ...
+make: Nothing to be done for 'signal-encrypt-benchmark'.
+Signal-in-SMPC encrypt benchmark
+aggregation: per-run maximum of party 0 and party 1
+size         runs     offline(s)      online(s)       total(s)
+16B             5       0.884125       0.020759       0.904322
+32B             5       0.961158       0.022502       0.983136
+64B             5       1.249986       0.026450       1.275059
+128B            5       1.717595       0.032129       1.748106
+256B            5       2.260823       0.040454       2.298971
+512B            5       3.820105       0.065661       3.882054
+1KB             5       7.016853       0.112014       7.120696
+party logs: /home/user/code/signal/mpc-e2ee/logs/exp_lan/signal-encrypt-benchmark/output_signal_encrypt_party_0.log, /home/user/code/signal/mpc-e2ee/logs/exp_lan/signal-encrypt-benchmark/output_signal_encrypt_party_1.log
+summary: /home/user/code/signal/mpc-e2ee/logs/exp_lan/signal-encrypt-benchmark/output_signal_encrypt.log
+Final network queue statistics:
+qdisc netem 801c: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+ Sent 6522249678 bytes 162179 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  73                 0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0
+
+===== running lan_benchmark_agmpc =====
+Applying isolated setting: delay 2ms (RTT ~2x), rate 1gbit
+qdisc netem 801d: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 4.2 ms
+Building the folklore three-party MASCOT + authenticated-GC Authn baseline ...
+make: 'signal-additive-benchmark-party.x' is up to date.
+make: Nothing to be done for 'signal-benchmark-agmpc'.
+AGMPC benchmark runs: 1
+protocol: EMP-AGMPC CMPC (n=3)
+input sharing: 3-party additive (all 3 parties online)
+workflow: non-robust three-server Authn baseline with separate client
+message: sid || id || nonce_c || r
+credential: PRF_r(nonce_c || j), j in {1,2,3}
+circuit scope: HKDF init + ARatchet step 1 + one 3-output PRF + HKDF_M + AES-CBC/HMAC
+Pi^ECTF: MP-SPDZ malicious additive Mascot (n=3)
+share lifecycle: freshly generated per run, passed in memory only
+server prekey registrations verified: 1
+verified runs: 1
+offline time: 32.860489 seconds
+  MP-SPDZ Pi^ECTF offline: 0.000000 seconds
+online time: 1.960646 seconds
+  session setup time: 1.589565 seconds
+    setup sender time: 1.481558 seconds
+    MP-SPDZ Pi^ECTF online: 0.000000 seconds
+  auth prf time: 0.140515 seconds
+  sendmsg time: 0.230567 seconds
+    sratchet time: 0.113143 seconds
+    setup encrypt time: 0.080504 seconds
+total time: 34.821134 seconds
+AGMPC communication: 784387754 bytes
+check: complete offline + online = total OK
+party logs: /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc_party_1.log, /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc_party_2.log, /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc_party_3.log
+client log: /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc_client.log
+summary: /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc.log
+Final network queue statistics:
+qdisc netem 801d: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+ Sent 3148961248 bytes 99512 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  14                 0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            2                  0.0
+TcpExtTCPTimeouts               0                  0.0
+
+===== summary =====
+OK    lan_signal                                       14s
+OK    lan_srauthn                                      11s
+OK    lan_e2e                                          41s
+OK    lan_e2e_srauthn                                  34s
+OK    lan_phase_time                                   11s
+OK    lan_phase_time_recv                              14s
+OK    lan_encrypt_benchmark                            91s
+OK    lan_benchmark_agmpc                              35s

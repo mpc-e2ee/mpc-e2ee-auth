@@ -1,0 +1,45 @@
+
+===== run 1 =====
+Start with id 2
+Received client input message:
+Signing-Request-Authentication Input Message:
+# Session ID = 0xb73c4688a8fcc47b40853cf29ee7d6c7
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+role: backup server
+Connected to server P0 at 127.0.0.1:18100
+Connected to server P1 at 127.0.0.1:18101
+# Commitment verified successfully
+# [server] total time: 11.8022 seconds
+
+===== run 2 =====
+Start with id 2
+Received client input message:
+Signing-Request-Authentication Input Message:
+# Session ID = 0x69c7e3145bed156c808381fec6e2de33
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+role: backup server
+Connected to server P0 at 127.0.0.1:18100
+Connected to server P1 at 127.0.0.1:18101
+# Commitment verified successfully
+# [server] total time: 11.0118 seconds
+
+===== run 3 =====
+Start with id 2
+Received client input message:
+Signing-Request-Authentication Input Message:
+# Session ID = 0xb42b4d48bf9d88692679e11d5b5dad5
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+role: backup server
+Connected to server P0 at 127.0.0.1:18100
+Connected to server P1 at 127.0.0.1:18101
+# Commitment verified successfully
+# [server] total time: 11.2237 seconds

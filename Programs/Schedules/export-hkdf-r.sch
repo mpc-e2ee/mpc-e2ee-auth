@@ -1,0 +1,11 @@
+1
+4
+export-hkdf-r-0:24 export-hkdf-r-hkdf_r-1:185023 export-hkdf-r-hkdf_r_init_phase-2:210299 export-hkdf-r-hkdf_r_init_phase_2-3:188100
+1 0
+0
+compile.py --prime 57896044618658097711785492504343953926634992332820282019728792003956564819949 -E shamir Programs/Source/export-hkdf-r.py
+p:57896044618658097711785492504343953926634992332820282019728792003956564819949
+opts: edabit split
+sec:40
+lg2:0
+online:371554 offline:0 n_parties:3

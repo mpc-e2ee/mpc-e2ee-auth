@@ -1,0 +1,240 @@
+
+===== run 1 =====
+Start with id 0
+Received client input message:
+Signing-Request-Authentication Input Message:
+# Session ID = 0x55535417b1022e71080c02ad33a5416
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+connected
+384 384 257 22307
+ABIT	614859
+check	338842
+permute	101266
+connected
+1280 1792 512 740695
+ABIT	9.25399e+06
+check	3.37032e+06
+permute	156384
+connected
+256 1024 768 379804
+ABIT	5.0065e+06
+check	1.85042e+06
+permute	168414
+connected
+1024 1024 449 132728
+ABIT	2.47535e+06
+check	998573
+permute	101256
+role: main node
+# Initial public key generation time: 0.969249 seconds
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 3
+Generated 3 tuples in 1.77909 seconds, throughput 1.68626, 268.153 kbytes per tuple
+Broadcasting 0.002628 MB in 34 rounds, taking 0.871573 seconds
+Exchanging one-to-one 0.71248 MB in 6 rounds, taking 0.180424 seconds
+Partial broadcasting 0.000104 MB in 4 rounds, taking 0.100874 seconds
+Receiving one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+Sending one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+
+SPDZ Ed25519 open counter: 1
+Minimal signing took 50.5166 ms and sending 96 bytes
+Broadcasting 9.6e-05 MB in 2 rounds, taking 0.050481 seconds
+
+SPDZ Ed25519 open counter: 0
+# [server] offline phase time: 44.5528 seconds
+# [server] generate commitment time: 0.10554 seconds
+# [setup sender] client prepk signature verification time: 0.00326658 seconds
+[setup sender] client prepk signature verified
+SPDZ Ed25519 open counter: 1
+# [setup sender] asymmetric key update time: 5.14571 seconds
+# [setup sender] total time: 6.33563 seconds
+# [server] session setup (SetupSender) time: 6.33564 seconds
+Signing-Request-Authentication Input Message:
+# Session ID = 0x55535417b1022e71080c02ad33a5416
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+# [server send] symmetric key ratchet time: 0.087767 seconds
+# [server] encrypt time: 0.116705 seconds
+# [server] send time: 0.305565 seconds
+# [server] send message time: 0.305569 seconds
+# Commitment verified successfully
+# [e2e] verify commitment time: 0.0504004 seconds
+SPDZ gfp open counter: 3
+SPDZ gfp open counter: 42
+SPDZ gfp open counter: 1
+SPDZ gfp open counter: 15
+# [server] total time: 51.4725 seconds
+[offline time] 44.552829 seconds
+[online time] 6.919649 seconds
+[session setup time] 6.335637 seconds
+[setup sender time] 6.335632 seconds
+[commitment time] 0.105540 seconds
+[sendmsg time] 0.305569 seconds
+[sratchet time] 0.087767 seconds
+[setup encrypt time] 0.116705 seconds
+[total time] 51.472478 seconds
+
+===== run 2 =====
+Start with id 0
+Received client input message:
+Signing-Request-Authentication Input Message:
+# Session ID = 0x178bedd99eae7881640b46b8246d0268
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+connected
+384 384 257 22307
+ABIT	603942
+check	333836
+permute	101256
+connected
+1280 1792 512 740695
+ABIT	9.59676e+06
+check	3.3989e+06
+permute	155719
+connected
+256 1024 768 379804
+ABIT	5.03049e+06
+check	1.83707e+06
+permute	154549
+connected
+1024 1024 449 132728
+ABIT	2.45399e+06
+check	931161
+permute	101119
+role: main node
+# Initial public key generation time: 0.969289 seconds
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 3
+Generated 3 tuples in 1.8096 seconds, throughput 1.65783, 268.153 kbytes per tuple
+Broadcasting 0.002628 MB in 34 rounds, taking 0.887983 seconds
+Exchanging one-to-one 0.71248 MB in 6 rounds, taking 0.178812 seconds
+Partial broadcasting 0.000104 MB in 4 rounds, taking 0.101129 seconds
+Receiving one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+Sending one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+
+SPDZ Ed25519 open counter: 1
+Minimal signing took 50.6771 ms and sending 96 bytes
+Broadcasting 9.6e-05 MB in 2 rounds, taking 0.0506272 seconds
+
+SPDZ Ed25519 open counter: 0
+# [server] offline phase time: 44.7301 seconds
+# [server] generate commitment time: 0.106825 seconds
+# [setup sender] client prepk signature verification time: 0.00240158 seconds
+[setup sender] client prepk signature verified
+SPDZ Ed25519 open counter: 1
+# [setup sender] asymmetric key update time: 5.14464 seconds
+# [setup sender] total time: 6.3365 seconds
+# [server] session setup (SetupSender) time: 6.33651 seconds
+Signing-Request-Authentication Input Message:
+# Session ID = 0x178bedd99eae7881640b46b8246d0268
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+# [server send] symmetric key ratchet time: 0.090369 seconds
+# [server] encrypt time: 0.116379 seconds
+# [server] send time: 0.30791 seconds
+# [server] send message time: 0.307917 seconds
+# Commitment verified successfully
+# [e2e] verify commitment time: 0.0503939 seconds
+SPDZ gfp open counter: 3
+SPDZ gfp open counter: 42
+SPDZ gfp open counter: 1
+SPDZ gfp open counter: 15
+# [server] total time: 51.6513 seconds
+[offline time] 44.730109 seconds
+[online time] 6.921177 seconds
+[session setup time] 6.336507 seconds
+[setup sender time] 6.336501 seconds
+[commitment time] 0.106825 seconds
+[sendmsg time] 0.307917 seconds
+[sratchet time] 0.090369 seconds
+[setup encrypt time] 0.116379 seconds
+[total time] 51.651286 seconds
+
+===== run 3 =====
+Start with id 0
+Received client input message:
+Signing-Request-Authentication Input Message:
+# Session ID = 0xcd407653fa7a836fe951201f8bd6344b
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+connected
+384 384 257 22307
+ABIT	603806
+check	336562
+permute	101311
+connected
+1280 1792 512 740695
+ABIT	9.60194e+06
+check	3.30156e+06
+permute	153312
+connected
+256 1024 768 379804
+ABIT	5.05083e+06
+check	1.7965e+06
+permute	157091
+connected
+1024 1024 449 132728
+ABIT	2.55733e+06
+check	932318
+permute	101090
+role: main node
+# Initial public key generation time: 0.968284 seconds
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 3
+Generated 3 tuples in 1.80846 seconds, throughput 1.65887, 268.153 kbytes per tuple
+Broadcasting 0.002628 MB in 34 rounds, taking 0.885805 seconds
+Exchanging one-to-one 0.71248 MB in 6 rounds, taking 0.180008 seconds
+Partial broadcasting 0.000104 MB in 4 rounds, taking 0.100705 seconds
+Receiving one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+Sending one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+
+SPDZ Ed25519 open counter: 1
+Minimal signing took 50.4765 ms and sending 96 bytes
+Broadcasting 9.6e-05 MB in 2 rounds, taking 0.0504083 seconds
+
+SPDZ Ed25519 open counter: 0
+# [server] offline phase time: 44.7228 seconds
+# [server] generate commitment time: 0.105831 seconds
+# [setup sender] client prepk signature verification time: 0.00241433 seconds
+[setup sender] client prepk signature verified
+SPDZ Ed25519 open counter: 1
+# [setup sender] asymmetric key update time: 5.14293 seconds
+# [setup sender] total time: 6.33243 seconds
+# [server] session setup (SetupSender) time: 6.33243 seconds
+Signing-Request-Authentication Input Message:
+# Session ID = 0xcd407653fa7a836fe951201f8bd6344b
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+# [server send] symmetric key ratchet time: 0.0879809 seconds
+# [server] encrypt time: 0.11573 seconds
+# [server] send time: 0.304869 seconds
+# [server] send message time: 0.304877 seconds
+# Commitment verified successfully
+# [e2e] verify commitment time: 0.0503685 seconds
+SPDZ gfp open counter: 3
+SPDZ gfp open counter: 42
+SPDZ gfp open counter: 1
+SPDZ gfp open counter: 15
+# [server] total time: 51.6379 seconds
+[offline time] 44.722755 seconds
+[online time] 6.915126 seconds
+[session setup time] 6.332434 seconds
+[setup sender time] 6.332429 seconds
+[commitment time] 0.105831 seconds
+[sendmsg time] 0.304877 seconds
+[sratchet time] 0.087981 seconds
+[setup encrypt time] 0.115730 seconds
+[total time] 51.637880 seconds

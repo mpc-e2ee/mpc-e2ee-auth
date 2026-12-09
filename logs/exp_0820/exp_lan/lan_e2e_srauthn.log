@@ -1,0 +1,14 @@
+Applying host setting: delay 2ms (RTT ~2x), rate 1gbit on: lo loopback0
+qdisc netem 8002: root refcnt 2 limit 100000 delay 2ms rate 1Gbit
+qdisc netem 8003: root refcnt 65 limit 100000 delay 2ms rate 1Gbit
+Verifying loopback TCP RTT ...
+measured TCP RTT: 4.4 ms
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+e2e SRAuthn runs: 3
+offline time: 31.693172 seconds
+online time: 2.350826 seconds
+  session setup time: 1.961519 seconds
+  commitment time: 0.039026 seconds
+  sendmsg time: 0.245199 seconds
+total time: 34.043997 seconds
+check: offline + online = total OK

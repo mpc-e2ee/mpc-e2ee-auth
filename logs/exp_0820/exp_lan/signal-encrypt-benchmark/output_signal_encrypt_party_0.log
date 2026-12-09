@@ -1,0 +1,315 @@
+connected
+768 768 193 96438
+ABIT	315953
+check	128964
+permute	8863
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=1 phase=offline seconds=0.877323642
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=1 phase=online seconds=0.021285748
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=1 phase=total seconds=0.898609390
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=1 verification=ok
+connected
+768 768 193 96438
+ABIT	319701
+check	129602
+permute	9632
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=2 phase=offline seconds=0.892248023
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=2 phase=online seconds=0.021759268
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=2 phase=total seconds=0.914007291
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=2 verification=ok
+connected
+768 768 193 96438
+ABIT	317113
+check	129106
+permute	9517
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=3 phase=offline seconds=0.898681220
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=3 phase=online seconds=0.019829601
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=3 phase=total seconds=0.918510821
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=3 verification=ok
+connected
+768 768 193 96438
+ABIT	319920
+check	127655
+permute	8761
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=4 phase=offline seconds=0.882383805
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=4 phase=online seconds=0.018361724
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=4 phase=total seconds=0.900745529
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=4 verification=ok
+connected
+768 768 193 96438
+ABIT	316254
+check	125780
+permute	9036
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=5 phase=offline seconds=0.869654651
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=5 phase=online seconds=0.018904552
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=5 phase=total seconds=0.888559203
+[signal-in-smpc encrypt] party=0 size=16B bytes=16 run=5 verification=ok
+connected
+896 896 321 105868
+ABIT	348599
+check	139030
+permute	9026
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=1 phase=offline seconds=0.954594137
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=1 phase=online seconds=0.019790189
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=1 phase=total seconds=0.974384326
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=1 verification=ok
+connected
+896 896 321 105868
+ABIT	335434
+check	145173
+permute	8858
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=2 phase=offline seconds=0.984813463
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=2 phase=online seconds=0.021051216
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=2 phase=total seconds=1.005864679
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=2 verification=ok
+connected
+896 896 321 105868
+ABIT	337699
+check	145173
+permute	8914
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=3 phase=offline seconds=0.947271260
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=3 phase=online seconds=0.021067513
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=3 phase=total seconds=0.968338773
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=3 verification=ok
+connected
+896 896 321 105868
+ABIT	350623
+check	138657
+permute	9119
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=4 phase=offline seconds=0.960354546
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=4 phase=online seconds=0.024114036
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=4 phase=total seconds=0.984468582
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=4 verification=ok
+connected
+896 896 321 105868
+ABIT	340557
+check	139363
+permute	8863
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=5 phase=offline seconds=0.958660659
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=5 phase=online seconds=0.022493089
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=5 phase=total seconds=0.981153748
+[signal-in-smpc encrypt] party=0 size=32B bytes=32 run=5 verification=ok
+connected
+1152 1152 577 145544
+ABIT	461517
+check	185218
+permute	9275
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=1 phase=offline seconds=1.239505321
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=1 phase=online seconds=0.024931900
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=1 phase=total seconds=1.264437221
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=1 verification=ok
+connected
+1152 1152 577 145544
+ABIT	470977
+check	182321
+permute	8865
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=2 phase=offline seconds=1.254810260
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=2 phase=online seconds=0.023729896
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=2 phase=total seconds=1.278540156
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=2 verification=ok
+connected
+1152 1152 577 145544
+ABIT	458566
+check	188952
+permute	8909
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=3 phase=offline seconds=1.259948954
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=3 phase=online seconds=0.025817527
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=3 phase=total seconds=1.285766481
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=3 verification=ok
+connected
+1152 1152 577 145544
+ABIT	472375
+check	183157
+permute	8960
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=4 phase=offline seconds=1.245855633
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=4 phase=online seconds=0.024892565
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=4 phase=total seconds=1.270748198
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=4 verification=ok
+connected
+1152 1152 577 145544
+ABIT	459099
+check	189820
+permute	9054
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=5 phase=offline seconds=1.249809560
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=5 phase=online seconds=0.025037449
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=5 phase=total seconds=1.274847009
+[signal-in-smpc encrypt] party=0 size=64B bytes=64 run=5 verification=ok
+connected
+1664 1664 1089 203957
+ABIT	647260
+check	252026
+permute	9156
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=1 phase=offline seconds=1.697842131
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=1 phase=online seconds=0.030132005
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=1 phase=total seconds=1.727974136
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=1 verification=ok
+connected
+1664 1664 1089 203957
+ABIT	652819
+check	255661
+permute	9152
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=2 phase=offline seconds=1.741866144
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=2 phase=online seconds=0.029005147
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=2 phase=total seconds=1.770871291
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=2 verification=ok
+connected
+1664 1664 1089 203957
+ABIT	655713
+check	259389
+permute	9200
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=3 phase=offline seconds=1.770065787
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=3 phase=online seconds=0.031103734
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=3 phase=total seconds=1.801169521
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=3 verification=ok
+connected
+1664 1664 1089 203957
+ABIT	650137
+check	246846
+permute	9041
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=4 phase=offline seconds=1.700585392
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=4 phase=online seconds=0.029647216
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=4 phase=total seconds=1.730232608
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=4 verification=ok
+connected
+1664 1664 1089 203957
+ABIT	629768
+check	260481
+permute	9144
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=5 phase=offline seconds=1.677616389
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=5 phase=online seconds=0.030050304
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=5 phase=total seconds=1.707666693
+[signal-in-smpc encrypt] party=0 size=128B bytes=128 run=5 verification=ok
+connected
+2688 2688 2113 320782
+ABIT	750179
+check	303858
+permute	56670
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=1 phase=offline seconds=2.283648760
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=1 phase=online seconds=0.037595320
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=1 phase=total seconds=2.321244080
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=1 verification=ok
+connected
+2688 2688 2113 320782
+ABIT	752478
+check	307605
+permute	66734
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=2 phase=offline seconds=2.252500937
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=2 phase=online seconds=0.039207300
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=2 phase=total seconds=2.291708237
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=2 verification=ok
+connected
+2688 2688 2113 320782
+ABIT	752088
+check	295931
+permute	62000
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=3 phase=offline seconds=2.274730068
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=3 phase=online seconds=0.038079363
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=3 phase=total seconds=2.312809431
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=3 verification=ok
+connected
+2688 2688 2113 320782
+ABIT	750647
+check	308281
+permute	60357
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=4 phase=offline seconds=2.274779602
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=4 phase=online seconds=0.037205260
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=4 phase=total seconds=2.311984862
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=4 verification=ok
+connected
+2688 2688 2113 320782
+ABIT	745514
+check	304297
+permute	58017
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=5 phase=offline seconds=2.218455396
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=5 phase=online seconds=0.037273309
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=5 phase=total seconds=2.255728705
+[signal-in-smpc encrypt] party=0 size=256B bytes=256 run=5 verification=ok
+connected
+4736 4736 4161 554433
+ABIT	1.31554e+06
+check	499486
+permute	62698
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=1 phase=offline seconds=3.823038700
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=1 phase=online seconds=0.060757486
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=1 phase=total seconds=3.883796186
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=1 verification=ok
+connected
+4736 4736 4161 554433
+ABIT	1.31998e+06
+check	493766
+permute	59859
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=2 phase=offline seconds=3.779124565
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=2 phase=online seconds=0.057724931
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=2 phase=total seconds=3.836849496
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=2 verification=ok
+connected
+4736 4736 4161 554433
+ABIT	1.32018e+06
+check	501802
+permute	62572
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=3 phase=offline seconds=3.826308982
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=3 phase=online seconds=0.061184282
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=3 phase=total seconds=3.887493264
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=3 verification=ok
+connected
+4736 4736 4161 554433
+ABIT	1.31571e+06
+check	494651
+permute	60598
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=4 phase=offline seconds=3.791087093
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=4 phase=online seconds=0.061055209
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=4 phase=total seconds=3.852142302
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=4 verification=ok
+connected
+4736 4736 4161 554433
+ABIT	1.29854e+06
+check	498370
+permute	67755
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=5 phase=offline seconds=3.880966373
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=5 phase=online seconds=0.063200483
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=5 phase=total seconds=3.944166856
+[signal-in-smpc encrypt] party=0 size=512B bytes=512 run=5 verification=ok
+connected
+8832 8832 8257 1021736
+ABIT	2.426e+06
+check	909868
+permute	66663
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=1 phase=offline seconds=7.095341002
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=1 phase=online seconds=0.101020499
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=1 phase=total seconds=7.196361501
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=1 verification=ok
+connected
+8832 8832 8257 1021736
+ABIT	2.44084e+06
+check	913860
+permute	60366
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=2 phase=offline seconds=6.994245353
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=2 phase=online seconds=0.110981444
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=2 phase=total seconds=7.105226797
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=2 verification=ok
+connected
+8832 8832 8257 1021736
+ABIT	2.37699e+06
+check	923700
+permute	57542
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=3 phase=offline seconds=7.000556810
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=3 phase=online seconds=0.104038794
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=3 phase=total seconds=7.104595604
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=3 verification=ok
+connected
+8832 8832 8257 1021736
+ABIT	2.41761e+06
+check	921174
+permute	61787
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=4 phase=offline seconds=6.938995314
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=4 phase=online seconds=0.100247003
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=4 phase=total seconds=7.039242317
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=4 verification=ok
+connected
+8832 8832 8257 1021736
+ABIT	2.43233e+06
+check	916673
+permute	60900
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=5 phase=offline seconds=7.055128996
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=5 phase=online seconds=0.097732783
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=5 phase=total seconds=7.152861779
+[signal-in-smpc encrypt] party=0 size=1KB bytes=1024 run=5 verification=ok

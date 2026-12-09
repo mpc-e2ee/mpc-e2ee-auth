@@ -1,0 +1,52 @@
+Applying isolated setting: delay 100ms (RTT ~2x), rate 50mbit
+qdisc netem 8031: root refcnt 2 limit 100000 delay 100ms rate 50Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 200.3 ms
+make: Nothing to be done for 'signal-phase-time-ag2pc'.
+
+===== Phase-Time Results =====
+
+--- Server (player 0) ---
+# [server] offline phase time: 156.903 seconds
+# [server] SetupSender time: 23.8535 seconds
+# [server send] symmetric key ratchet time: 0.257995 seconds
+# [server send] encrypt time: 0.415796 seconds
+# [server send] total time: 1.07524 seconds
+# [server] send_message (SRatchet_send + Encrypt) time: 1.07524 seconds
+
+--- Server (player 1) ---
+# [server] offline phase time: 156.803 seconds
+# [server] SetupSender time: 23.8594 seconds
+# [server send] symmetric key ratchet time: 0.252611 seconds
+# [server send] encrypt time: 0.416429 seconds
+# [server send] total time: 1.06995 seconds
+# [server] send_message (SRatchet_send + Encrypt) time: 1.06995 seconds
+
+--- Client ---
+# [client] offline phase time: 156.906 seconds
+[client recv: hello] server prepk signature verified
+# [client] SetupReceiver (recv_hello) time: 4.6804 seconds
+# [client] symmetric ratchet update time time: 1.3494e-05 seconds
+# [client] message decryption time time: 3.8728e-05 seconds
+# [client] recv_message (SRatchet_recv + Decrypt) time: 20.345 seconds
+
+Full logs in: /home/user/code/signal/mpc-e2ee/logs/wan4/
+[asymmetric ratchet] # [setup sender] asymmetric key update time: 19.2731 seconds
+phase-time runs: 1
+offline time: 156.903000 seconds
+online time: 24.928740 seconds
+  setup sender time: 23.853500 seconds
+    asymmetric ratchet time: 19.273100 seconds
+  sendmsg time: 1.075240 seconds
+total time: 181.831740 seconds
+All phases completed successfully.
+Final network queue statistics:
+qdisc netem 8031: root refcnt 2 limit 100000 delay 100ms rate 50Mbit
+ Sent 641713216 bytes 21972 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 1254b 19p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  17                 0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               36                 0.0

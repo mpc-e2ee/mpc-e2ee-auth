@@ -1,0 +1,8 @@
+e2e runs: 3
+offline time: 156.473930 seconds
+online time: 21.057877 seconds
+  session setup time: 18.585831 seconds
+  auth prf time: 0.990702 seconds
+  sendmsg time: 0.921211 seconds
+total time: 177.531807 seconds
+check: offline + online = total OK

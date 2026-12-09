@@ -1,0 +1,13 @@
+signal runs: 1
+offline time: 16.689081 seconds
+online time: 3.210780 seconds
+  session setup time: 2.778290 seconds
+    setup sender time: 2.778284 seconds
+  auth prf time: 0.154441 seconds
+  sendmsg time: 0.186368 seconds
+    sratchet time: 0.078154 seconds
+    setup encrypt time: 0.067354 seconds
+total time: 19.899861 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2

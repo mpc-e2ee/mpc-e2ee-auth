@@ -1,0 +1,13 @@
+Start with id 2
+Received client input message:
+Signing-Request-Authentication Input Message:
+# Session ID = 0xd61b0b856ba554091ed676fd6580b9d2
+# Signing Request = 0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+role: backup server
+Connected to server P0 at 127.0.0.1:18100
+Connected to server P1 at 127.0.0.1:18101
+# Commitment verified successfully
+# [server] total time: 51.6313 seconds

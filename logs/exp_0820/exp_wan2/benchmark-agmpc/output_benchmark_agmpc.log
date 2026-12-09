@@ -1,0 +1,24 @@
+AGMPC benchmark runs: 1
+protocol: EMP-AGMPC CMPC (n=3)
+input sharing: 3-party additive (all 3 parties online)
+workflow: non-robust three-server Authn baseline with separate client
+message: sid || id || nonce_c || r
+credential: PRF_r(nonce_c || j), j in {1,2,3}
+circuit scope: HKDF init + ARatchet step 1 + one 3-output PRF + HKDF_M + AES-CBC/HMAC
+Pi^ECTF: MP-SPDZ malicious additive Mascot (n=3)
+share lifecycle: freshly generated per run, passed in memory only
+server prekey registrations verified: 1
+verified runs: 1
+offline time: 38.052001 seconds
+  MP-SPDZ Pi^ECTF offline: 0.000000 seconds
+online time: 7.491362 seconds
+  session setup time: 6.799685 seconds
+    setup sender time: 6.496827 seconds
+    MP-SPDZ Pi^ECTF online: 0.000000 seconds
+  auth prf time: 0.242577 seconds
+  sendmsg time: 0.449099 seconds
+    sratchet time: 0.215683 seconds
+    setup encrypt time: 0.181954 seconds
+total time: 45.543363 seconds
+AGMPC communication: 784387754 bytes
+check: complete offline + online = total OK

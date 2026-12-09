@@ -1,0 +1,30 @@
+Building the folklore three-party MASCOT + authenticated-GC Authn baseline ...
+make: 'signal-additive-benchmark-party.x' is up to date.
+make: Nothing to be done for 'signal-benchmark-agmpc'.
+AGMPC benchmark runs: 1
+protocol: EMP-AGMPC CMPC (n=3)
+input sharing: 3-party additive (all 3 parties online)
+workflow: non-robust three-server Authn baseline with separate client
+message: sid || id || nonce_c || r
+credential: PRF_r(nonce_c || j), j in {1,2,3}
+circuit scope: HKDF init + ARatchet step 1 + one 3-output PRF + HKDF_M + AES-CBC/HMAC
+Pi^ECTF: MP-SPDZ malicious additive Mascot (n=3)
+share lifecycle: freshly generated per run, passed in memory only
+server prekey registrations verified: 1
+verified runs: 1
+offline time: 32.860489 seconds
+  MP-SPDZ Pi^ECTF offline: 0.000000 seconds
+online time: 1.960646 seconds
+  session setup time: 1.589565 seconds
+    setup sender time: 1.481558 seconds
+    MP-SPDZ Pi^ECTF online: 0.000000 seconds
+  auth prf time: 0.140515 seconds
+  sendmsg time: 0.230567 seconds
+    sratchet time: 0.113143 seconds
+    setup encrypt time: 0.080504 seconds
+total time: 34.821134 seconds
+AGMPC communication: 784387754 bytes
+check: complete offline + online = total OK
+party logs: /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc_party_1.log, /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc_party_2.log, /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc_party_3.log
+client log: /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc_client.log
+summary: /home/user/code/signal/mpc-e2ee/logs/exp_lan/benchmark-agmpc/output_benchmark_agmpc.log

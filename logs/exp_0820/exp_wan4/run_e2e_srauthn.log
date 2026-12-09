@@ -1,0 +1,9 @@
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+e2e SRAuthn runs: 3
+offline time: 505.528912 seconds
+online time: 80.031209 seconds
+  session setup time: 73.492687 seconds
+  commitment time: 1.226834 seconds
+  sendmsg time: 3.227901 seconds
+total time: 585.560121 seconds
+check: offline + online = total OK

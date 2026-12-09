@@ -1,0 +1,10 @@
+=== Phase-Time Client Test ===
+Connected to server P0 at 127.0.0.1:17000
+Connected to server P1 at 127.0.0.1:17001
+# [client] offline phase time: 9.89222 seconds
+[client recv: hello] server prepk signature verified
+# [client] SetupReceiver (recv_hello) time: 0.11898 seconds
+# [client] symmetric ratchet update time time: 1.1536e-05 seconds
+# [client] message decryption time time: 2.9319e-05 seconds
+# [client] recv_message (SRatchet_recv + Decrypt) time: 0.627693 seconds
+=== Phase-Time Client Test Complete ===

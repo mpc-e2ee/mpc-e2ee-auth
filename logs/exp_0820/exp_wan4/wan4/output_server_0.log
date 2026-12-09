@@ -1,0 +1,48 @@
+connected
+1280 1792 512 740695
+ABIT	3.83716e+07
+check	1.35268e+07
+permute	480476
+connected
+512 1024 512 300200
+ABIT	1.64691e+07
+check	5.77048e+06
+permute	482021
+connected
+256 1024 768 379804
+ABIT	2.00155e+07
+check	7.13058e+06
+permute	479136
+connected
+832 832 193 156034
+ABIT	1.15012e+07
+check	4.25002e+06
+permute	401782
+=== Phase-Time (SetupReceiver) Server Test (id=0) ===
+# Initial public key generation time: 3.71276 seconds
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 3
+Generated 3 tuples in 6.87571 seconds, throughput 0.436319, 268.153 kbytes per tuple
+Broadcasting 0.002628 MB in 34 rounds, taking 3.44629 seconds
+Exchanging one-to-one 0.71248 MB in 6 rounds, taking 0.716815 seconds
+Partial broadcasting 0.000104 MB in 4 rounds, taking 0.401446 seconds
+Receiving one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+Sending one-to-one 0.089246 MB in 8 rounds, taking 0 seconds
+
+SPDZ Ed25519 open counter: 1
+Minimal signing took 200.998 ms and sending 96 bytes
+Broadcasting 9.6e-05 MB in 2 rounds, taking 0.200932 seconds
+
+SPDZ Ed25519 open counter: 0
+# [server] offline phase time: 196.254 seconds
+# [setup receiver] asymmetric key setup time: 5.87113 seconds
+# [setup receiver] total time: 25.1478 seconds
+# [server] SetupReceiver time: 25.1478 seconds
+# [server recv] symmetric key ratchet time: 0.245011 seconds
+# [server recv] decrypt time: 0.42926 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.67444 seconds
+=== Phase-Time (SetupReceiver) Server Test Complete ===
+SPDZ gfp open counter: 3
+SPDZ gfp open counter: 50
+SPDZ gfp open counter: 1
+SPDZ gfp open counter: 14

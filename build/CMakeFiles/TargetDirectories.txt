@@ -1,0 +1,7 @@
+/home/user/code/MP-SPDZ/build/CMakeFiles/munit.dir
+/home/user/code/MP-SPDZ/build/CMakeFiles/run-tests.dir
+/home/user/code/MP-SPDZ/build/CMakeFiles/simde-test-native.dir
+/home/user/code/MP-SPDZ/build/CMakeFiles/simde-test-emul.dir
+/home/user/code/MP-SPDZ/build/CMakeFiles/test.dir
+/home/user/code/MP-SPDZ/build/CMakeFiles/edit_cache.dir
+/home/user/code/MP-SPDZ/build/CMakeFiles/rebuild_cache.dir

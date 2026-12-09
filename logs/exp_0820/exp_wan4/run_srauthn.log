@@ -1,0 +1,16 @@
+make: Nothing to be done for 'signal-srauthn-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+SRAuthn runs: 1
+offline time: 168.676167 seconds
+online time: 26.611751 seconds
+  session setup time: 24.437389 seconds
+    setup sender time: 24.437384 seconds
+  commitment time: 0.411310 seconds
+  sendmsg time: 1.069687 seconds
+    sratchet time: 0.246722 seconds
+    setup encrypt time: 0.421256 seconds
+total time: 195.287918 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2

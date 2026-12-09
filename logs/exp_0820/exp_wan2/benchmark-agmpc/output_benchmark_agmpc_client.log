@@ -1,0 +1,7 @@
+
+===== run 1 port 24000 =====
+[client] exchanged Edwards public keys with server processes
+[client] computed five session DH values locally
+[client] decrypted sid || id || nonce_c || r and verified MAC
+[client] sent three Authn credentials
+client Authn verification ok

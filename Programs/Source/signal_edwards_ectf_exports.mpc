@@ -1,0 +1,97 @@
+# Append these exports to the MP-SPDZ source program that already exports
+# hkdf_r_init_phase, hkdf_r_init_phase_2, hkdf_r, hkdf_m,
+# encrypt_cbc, and decrypt_cbc.
+#
+# Compile the complete program over p = 2^255 - 19. The C++ benchmark invokes
+# ectf_edwards_to_u_3pc through Machine::run_function().
+
+from Compiler.library import export
+from Compiler.types import cint, sint
+
+
+# Edwards25519 is the twisted Edwards curve
+#     -x^2 + y^2 = 1 + d*x^2*y^2
+# over F_p, where d = -121665 / 121666.
+def _edwards_d():
+    return cint(-121665).field_div(cint(121666))
+
+
+def _edwards_add(p, q, d):
+    """Affine Edwards addition; inputs are not validated by design."""
+    x_1, y_1 = p
+    x_2, y_2 = q
+
+    xx = x_1 * x_2
+    yy = y_1 * y_2
+    cross = xx * yy
+
+    x_num = x_1 * y_2 + y_1 * x_2
+    x_den = sint(1) + d * cross
+    y_num = yy + xx                 # a = -1
+    y_den = sint(1) - d * cross
+
+    return x_num.field_div(x_den), y_num.field_div(y_den)
+
+
+def _edwards_neg(p):
+    x, y = p
+    return -x, y
+
+
+def _edwards_mul_three(p, d):
+    return _edwards_add(_edwards_add(p, p, d), p, d)
+
+
+def _reconstruct_3pc_t1(points):
+    """
+    Reconstruct a degree-one Shamir point sharing evaluated at 1, 2, 3.
+
+    Lagrange coefficients at zero are (3, -3, 1), hence
+        P = 3*P_1 - 3*P_2 + P_3.
+    """
+    d = _edwards_d()
+    three_p_1 = _edwards_mul_three(points[0], d)
+    minus_three_p_2 = _edwards_neg(_edwards_mul_three(points[1], d))
+    result = _edwards_add(three_p_1, minus_three_p_2, d)
+    return _edwards_add(result, points[2], d)
+
+
+@export
+def ectf_edwards_to_u_3pc(inputs, outputs):
+    """
+    Pi^ECTF for n=3, t=1.
+
+    Input order:
+        inputs = (x_1, y_1, x_2, y_2, x_3, y_3),
+    where (x_i, y_i) are privately supplied coordinates of party i's local
+    Edwards point share.
+
+    Output:
+        outputs[0] = [u], where u = (1 + y(P)) / (1 - y(P)) and
+        P = 3*P_1 - 3*P_2 + P_3.
+
+    Deliberately omitted, as requested:
+      * Edwards curve-membership checks;
+      * subgroup checks;
+      * consistency checks against authenticated scalar shares;
+      * checks that denominators are non-zero.
+    """
+    points = [
+        (inputs[0], inputs[1]),
+        (inputs[2], inputs[3]),
+        (inputs[4], inputs[5]),
+    ]
+    _, y = _reconstruct_3pc_t1(points)
+    outputs[0] = (sint(1) + y).field_div(sint(1) - y)
+
+
+@export
+def random_128(inputs, outputs):
+    # Secret nonce generated directly from malicious-secure shared bits.
+    bits = [sint.get_random_bit() for _ in range(128)]
+    outputs[0] = sint.bit_compose(bits)
+
+
+# Instantiate array signatures for the export compiler.
+ectf_edwards_to_u_3pc(sint.Array(6), sint.Array(1))
+random_128(sint.Array(1), sint.Array(1))

@@ -1,0 +1,48 @@
+Applying isolated setting: delay 100ms (RTT ~2x), rate 50mbit
+qdisc netem 8032: root refcnt 2 limit 100000 delay 100ms rate 50Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 200.5 ms
+make: Nothing to be done for 'signal-phase-time-recv-ag2pc'.
+
+===== Phase-Time (SetupReceiver) Results =====
+
+--- Server (player 0) ---
+# [server] offline phase time: 196.254 seconds
+# [server] SetupReceiver time: 25.1478 seconds
+# [server recv] symmetric key ratchet time: 0.245011 seconds
+# [server recv] decrypt time: 0.42926 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.67444 seconds
+
+--- Server (player 1) ---
+# [server] offline phase time: 196.154 seconds
+# [server] SetupReceiver time: 25.1482 seconds
+# [server recv] symmetric key ratchet time: 0.246611 seconds
+# [server recv] decrypt time: 0.428768 seconds
+# [server] recv_message (SRatchet_recv + Decrypt) time: 0.675548 seconds
+
+--- Client ---
+# [client] offline phase time: 196.26 seconds
+[client recv: hello] server prepk signature verified
+# [client] symmetric ratchet update time time: 1.18e-05 seconds
+# [client] message encryption time time: 0.000154031 seconds
+
+Full logs in: /home/user/code/signal/mpc-e2ee/logs/wan4/
+[asymmetric ratchet] # [setup receiver] asymmetric key setup time: 5.87113 seconds
+phase-time-recv runs: 1
+offline time: 196.254000 seconds
+online time: 25.822240 seconds
+  setup receiver time: 25.147800 seconds
+    asymmetric ratchet time: 5.871130 seconds
+  recvmsg time: 0.674440 seconds
+total time: 222.076240 seconds
+All phases completed successfully.
+Final network queue statistics:
+qdisc netem 8032: root refcnt 2 limit 100000 delay 100ms rate 50Mbit
+ Sent 830404030 bytes 26886 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 1320b 20p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  14                 0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               47                 0.0

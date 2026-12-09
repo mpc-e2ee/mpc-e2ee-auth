@@ -1,0 +1,30 @@
+Applying isolated setting: delay 25ms (RTT ~2x), rate 200mbit
+qdisc netem 8026: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+Verifying isolated loopback TCP RTT ...
+measured TCP RTT: 51.0 ms
+make: Nothing to be done for 'signal-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+signal runs: 1
+offline time: 52.128361 seconds
+online time: 7.039604 seconds
+  session setup time: 6.188170 seconds
+    setup sender time: 6.188164 seconds
+  auth prf time: 0.312566 seconds
+  sendmsg time: 0.335631 seconds
+    sratchet time: 0.106058 seconds
+    setup encrypt time: 0.128365 seconds
+total time: 59.167965 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2
+Final network queue statistics:
+qdisc netem 8026: root refcnt 2 limit 100000 delay 25ms rate 200Mbit
+ Sent 832545158 bytes 28463 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 2310b 35p requeues 0
+TCP retransmission statistics:
+#kernel
+TcpRetransSegs                  1                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+TcpExtTCPFastRetrans            0                  0.0
+TcpExtTCPTimeouts               0                  0.0

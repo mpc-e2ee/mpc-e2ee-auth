@@ -1,0 +1,1 @@
+g++ -std=c++17 -O2 demo_aes256_bristol.cpp -o demo_aes256_bristol -lemp-tool -lgmp

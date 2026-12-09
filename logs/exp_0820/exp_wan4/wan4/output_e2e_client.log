@@ -1,0 +1,36 @@
+
+===== run 1 =====
+Connected to server P0 at 127.0.0.1:18000
+Connected to server P1 at 127.0.0.1:18001
+Connected to server P2 at 127.0.0.1:18002
+Connected to server P0 at 127.0.0.1:17000
+Connected to server P1 at 127.0.0.1:17001
+# [client] offline phase time time: 196.703 seconds
+[client recv: hello] server prepk signature verified
+# [client] handshake phase time time: 4.68384 seconds
+# [client] symmetric ratchet update time time: 1.288e-05 seconds
+# [client] message decryption time time: 3.7218e-05 seconds
+
+===== run 2 =====
+Connected to server P0 at 127.0.0.1:18000
+Connected to server P1 at 127.0.0.1:18001
+Connected to server P2 at 127.0.0.1:18002
+Connected to server P0 at 127.0.0.1:17000
+Connected to server P1 at 127.0.0.1:17001
+# [client] offline phase time time: 196.222 seconds
+[client recv: hello] server prepk signature verified
+# [client] handshake phase time time: 4.68181 seconds
+# [client] symmetric ratchet update time time: 4.5348e-05 seconds
+# [client] message decryption time time: 3.372e-05 seconds
+
+===== run 3 =====
+Connected to server P0 at 127.0.0.1:18000
+Connected to server P1 at 127.0.0.1:18001
+Connected to server P2 at 127.0.0.1:18002
+Connected to server P0 at 127.0.0.1:17000
+Connected to server P1 at 127.0.0.1:17001
+# [client] offline phase time time: 196.951 seconds
+[client recv: hello] server prepk signature verified
+# [client] handshake phase time time: 4.6804 seconds
+# [client] symmetric ratchet update time time: 4.8086e-05 seconds
+# [client] message decryption time time: 4.5398e-05 seconds

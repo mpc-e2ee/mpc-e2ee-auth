@@ -1,0 +1,13 @@
+SRAuthn runs: 1
+offline time: 14.450698 seconds
+online time: 3.144825 seconds
+  session setup time: 2.846889 seconds
+    setup sender time: 2.846884 seconds
+  commitment time: 0.044245 seconds
+  sendmsg time: 0.161538 seconds
+    sratchet time: 0.064049 seconds
+    setup encrypt time: 0.055859 seconds
+total time: 17.595523 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2

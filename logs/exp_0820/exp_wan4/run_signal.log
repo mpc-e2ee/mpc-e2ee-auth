@@ -1,0 +1,16 @@
+make: Nothing to be done for 'signal-ag2pc'.
+[robust round 1] mains=(0,1) backup=2
+[robust round 1] accepted by 3 servers
+signal runs: 1
+offline time: 197.187940 seconds
+online time: 27.116285 seconds
+  session setup time: 23.922372 seconds
+    setup sender time: 23.922364 seconds
+  auth prf time: 1.357584 seconds
+  sendmsg time: 1.069833 seconds
+    sratchet time: 0.241868 seconds
+    setup encrypt time: 0.426000 seconds
+total time: 224.304225 seconds
+check: offline + online = total OK
+robust rounds attempted: 1
+successful role: 0,1,2

@@ -1,0 +1,14 @@
+Building Signal-in-SMPC encrypt benchmark and seven sized circuits ...
+make: Nothing to be done for 'signal-encrypt-benchmark'.
+Signal-in-SMPC encrypt benchmark
+aggregation: per-run maximum of party 0 and party 1
+size         runs     offline(s)      online(s)       total(s)
+16B             5       4.310390       0.114461       4.424082
+32B             5       4.558988       0.114695       4.672763
+64B             5       5.879282       0.118300       5.997169
+128B            5       7.604631       0.123973       7.727728
+256B            5       9.333658       0.137124       9.469801
+512B            5      15.000294       0.163475      15.161317
+1KB             5      26.629126       0.212893      26.836398
+party logs: /home/user/code/signal/mpc-e2ee/logs/signal-encrypt-benchmark/wan3/output_signal_encrypt_party_0.log, /home/user/code/signal/mpc-e2ee/logs/signal-encrypt-benchmark/wan3/output_signal_encrypt_party_1.log
+summary: /home/user/code/signal/mpc-e2ee/logs/signal-encrypt-benchmark/wan3/output_signal_encrypt.log

@@ -1,0 +1,10 @@
+Connected to server P0 at 127.0.0.1:18000
+Connected to server P1 at 127.0.0.1:18001
+Connected to server P2 at 127.0.0.1:18002
+Connected to server P0 at 127.0.0.1:17000
+Connected to server P1 at 127.0.0.1:17001
+# [client] offline phase time time: 16.7029 seconds
+[client recv: hello] server prepk signature verified
+# [client] handshake phase time time: 0.447827 seconds
+# [client] symmetric ratchet update time time: 1.866e-05 seconds
+# [client] message decryption time time: 6.4331e-05 seconds

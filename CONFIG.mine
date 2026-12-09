@@ -1,0 +1,5 @@
+
+# Allow slow connection setup under simulated WAN latency (default 60 seconds).
+# Raised from 300 to 1200 so extreme-WAN profiles (wan3/wan4) do not abort on
+# slow peer connection establishment.
+MY_CFLAGS += -DCONNECTION_TIMEOUT=1200

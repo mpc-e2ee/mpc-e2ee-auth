@@ -1,0 +1,45 @@
+
+===== run 1 =====
+Start with id 2
+Received client input message:
+Authentication Input Message:
+# Session ID = 0x89b30bdb552564647852c55e1de02140
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+role: backup server
+Connected to server P0 at 127.0.0.1:18100
+Connected to server P1 at 127.0.0.1:18101
+# Backup authentication PRF verified successfully
+# [server] total time: 223.317 seconds
+
+===== run 2 =====
+Start with id 2
+Received client input message:
+Authentication Input Message:
+# Session ID = 0x91a3ffed994ea032770bda0551f5929f
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+role: backup server
+Connected to server P0 at 127.0.0.1:18100
+Connected to server P1 at 127.0.0.1:18101
+# Backup authentication PRF verified successfully
+# [server] total time: 223.213 seconds
+
+===== run 3 =====
+Start with id 2
+Received client input message:
+Authentication Input Message:
+# Session ID = 0xd7d8256504647b68ece6b4aecc7b754b
+# Identity = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Main Server 1 = 0x0
+# Main Server 2 = 0x1
+# Backup Server = 0x2
+role: backup server
+Connected to server P0 at 127.0.0.1:18100
+Connected to server P1 at 127.0.0.1:18101
+# Backup authentication PRF verified successfully
+# [server] total time: 224.016 seconds

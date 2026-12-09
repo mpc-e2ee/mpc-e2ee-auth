@@ -1,0 +1,8 @@
+
+===== run 1 port 24000 =====
+SPDZ Ed25519 open counter: 1
+SPDZ Ed25519 open counter: 2
+SPDZ gfp open counter: 10
+# Authentication PRF verified successfully for server 1
+Significant amount of unused inverses of SPDZ gfp distorting the benchmark. For more accurate benchmarks, consider reducing the batch size with --batch-size.
+SPDZ gfp open counter: 126
